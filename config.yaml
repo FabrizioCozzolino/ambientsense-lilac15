@@ -1,17 +1,15 @@
 system:
-  use_mock: true
+  use_mock: false
   sample_interval_sec: 1.0
   log_file: "logs/events.jsonl"
 
 pins:
   pir: 17
-  light_sensor: 27
-  ultrasonic_trigger: 23
-  ultrasonic_echo: 24
+  i2c_bus: 1
+  veml7700_addr: 0x10
 
 thresholds:
-  light_on_level: 0.5
-  person_distance_cm: 120.0
+  light_on_level: 10.0
   empty_room_timeout_sec: 5.0
 
 events:
