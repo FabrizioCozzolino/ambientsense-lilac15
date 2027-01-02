@@ -1,0 +1,1408 @@
+{
+  "version": "1",
+  "pip_version": "25.1.1",
+  "installed": [
+    {
+      "metadata": {
+        "metadata_version": "2.4",
+        "name": "pillow",
+        "version": "13.1.0",
+        "dynamic": [
+          "license-file"
+        ],
+        "summary": "Python Imaging Library (fork)",
+        "description": "<p align=\"center\">\n    <img width=\"248\" height=\"250\" src=\"https://raw.githubusercontent.com/python-pillow/pillow-logo/main/pillow-logo-248x250.png\" alt=\"Pillow logo\">\n</p>\n\n# Pillow\n\n## Python Imaging Library (Fork)\n\nPillow is the friendly PIL fork by [Jeffrey 'Alex' Clark and\ncontributors](https://github.com/python-pillow/Pillow/graphs/contributors).\nPIL is the Python Imaging Library by Fredrik Lundh and contributors.\nDevelopment is supported by:\n- [Thanks.dev](https://thanks.dev) (since 2023)\n- [GitHub Sponsors](https://github.com/sponsors/python-pillow) (since 2026)\n\n<table>\n    <tr>\n        <th>docs</th>\n        <td>\n            <a href=\"https://pillow.readthedocs.io/?badge=latest\"><img\n                alt=\"Documentation Status\"\n                src=\"https://app.readthedocs.org/projects/pillow/badge/?version=latest\"></a>\n        </td>\n    </tr>\n    <tr>\n        <th>tests</th>\n        <td>\n            <a href=\"https://github.com/python-pillow/Pillow/actions/workflows/lint.yml\"><img\n                alt=\"GitHub Actions build status (Lint)\"\n                src=\"https://github.com/python-pillow/Pillow/workflows/Lint/badge.svg\"></a>\n            <a href=\"https://github.com/python-pillow/Pillow/actions/workflows/test.yml\"><img\n                alt=\"GitHub Actions build status (Test Linux and macOS)\"\n                src=\"https://github.com/python-pillow/Pillow/workflows/Test/badge.svg\"></a>\n            <a href=\"https://github.com/python-pillow/Pillow/actions/workflows/test-windows.yml\"><img\n                alt=\"GitHub Actions build status (Test Windows)\"\n                src=\"https://github.com/python-pillow/Pillow/workflows/Test%20Windows/badge.svg\"></a>\n            <a href=\"https://github.com/python-pillow/Pillow/actions/workflows/test-msys2.yml\"><img\n                alt=\"GitHub Actions build status (Test MSYS2)\"\n                src=\"https://github.com/python-pillow/Pillow/workflows/Test%20MSYS2/badge.svg\"></a>\n            <a href=\"https://github.com/python-pillow/Pillow/actions/workflows/test-docker.yml\"><img\n                alt=\"GitHub Actions build status (Test Docker)\"\n                src=\"https://github.com/python-pillow/Pillow/workflows/Test%20Docker/badge.svg\"></a>\n            <a href=\"https://github.com/python-pillow/Pillow/actions/workflows/wheels.yml\"><img\n                alt=\"GitHub Actions build status (Wheels)\"\n                src=\"https://github.com/python-pillow/Pillow/workflows/Wheels/badge.svg\"></a>\n            <a href=\"https://app.codecov.io/gh/python-pillow/Pillow\"><img\n                alt=\"Code coverage\"\n                src=\"https://codecov.io/gh/python-pillow/Pillow/branch/main/graph/badge.svg\"></a>\n            <a href=\"https://issues.oss-fuzz.com/issues?q=title:pillow\"><img\n                alt=\"Fuzzing Status\"\n                src=\"https://oss-fuzz-build-logs.storage.googleapis.com/badges/pillow.svg\"></a>\n        </td>\n    </tr>\n    <tr>\n        <th>package</th>\n        <td>\n            <a href=\"https://zenodo.org/badge/latestdoi/17549/python-pillow/Pillow\"><img\n                alt=\"Zenodo\"\n                src=\"https://zenodo.org/badge/17549/python-pillow/Pillow.svg\"></a>\n            <a href=\"https://pypi.org/project/pillow/\"><img\n                alt=\"Newest PyPI version\"\n                src=\"https://img.shields.io/pypi/v/pillow.svg\"></a>\n            <a href=\"https://pypi.org/project/pillow/\"><img\n                alt=\"Number of PyPI downloads\"\n                src=\"https://img.shields.io/pypi/dm/pillow.svg\"></a>\n            <a href=\"https://www.bestpractices.dev/projects/6331\"><img\n                alt=\"OpenSSF Best Practices\"\n                src=\"https://www.bestpractices.dev/projects/6331/badge\"></a>\n        </td>\n    </tr>\n    <tr>\n        <th>social</th>\n        <td>\n            <a href=\"https://fosstodon.org/@pillow\"><img\n                alt=\"Follow on https://fosstodon.org/@pillow\"\n                src=\"https://img.shields.io/badge/publish-on%20Mastodon-595aff.svg\"\n                rel=\"me\"></a>\n        </td>\n    </tr>\n</table>\n\n## Overview\n\nThe Python Imaging Library adds image processing capabilities to your Python interpreter.\n\nThis library provides extensive file format support, an efficient internal representation, and fairly powerful image processing capabilities.\n\nThe core image library is designed for fast access to data stored in a few basic pixel formats. It should provide a solid foundation for a general image processing tool.\n\n## More information\n\n- [Documentation](https://pillow.readthedocs.io/)\n  - [Installation](https://pillow.readthedocs.io/en/latest/installation/basic-installation.html)\n  - [Handbook](https://pillow.readthedocs.io/en/latest/handbook/index.html)\n- [Contribute](https://github.com/python-pillow/Pillow/blob/main/.github/CONTRIBUTING.md)\n  - [Issues](https://github.com/python-pillow/Pillow/issues)\n  - [Pull requests](https://github.com/python-pillow/Pillow/pulls)\n- [Release notes](https://pillow.readthedocs.io/en/stable/releasenotes/index.html)\n- [Changelog](https://github.com/python-pillow/Pillow/releases)\n  - [Pre-fork](https://github.com/python-pillow/Pillow/blob/main/CHANGES.rst#pre-fork)\n\n## Report a vulnerability\n\nTo report sensitive vulnerability information, report it [privately on GitHub](https://github.com/python-pillow/Pillow/security/advisories/new).\n\nDO NOT report sensitive vulnerability information in public.\n",
+        "description_content_type": "text/markdown",
+        "keywords": [
+          "Imaging"
+        ],
+        "author_email": "Jeffrey 'Alex' Clark <aclark@aclark.net>",
+        "license_expression": "MIT-CMU",
+        "license_file": [
+          "LICENSE"
+        ],
+        "classifier": [
+          "Development Status :: 6 - Mature",
+          "Programming Language :: Python :: 3 :: Only",
+          "Programming Language :: Python :: 3.11",
+          "Programming Language :: Python :: 3.12",
+          "Programming Language :: Python :: 3.13",
+          "Programming Language :: Python :: 3.14",
+          "Programming Language :: Python :: 3.15",
+          "Programming Language :: Python :: Implementation :: CPython",
+          "Programming Language :: Python :: Implementation :: PyPy",
+          "Topic :: Multimedia :: Graphics",
+          "Topic :: Multimedia :: Graphics :: Capture :: Digital Camera",
+          "Topic :: Multimedia :: Graphics :: Capture :: Screen Capture",
+          "Topic :: Multimedia :: Graphics :: Graphics Conversion",
+          "Topic :: Multimedia :: Graphics :: Viewers",
+          "Typing :: Typed"
+        ],
+        "requires_dist": [
+          "furo; extra == \"docs\"",
+          "olefile; extra == \"docs\"",
+          "sphinx>=8.2; extra == \"docs\"",
+          "sphinx-autobuild; extra == \"docs\"",
+          "sphinx-copybutton; extra == \"docs\"",
+          "sphinx-inline-tabs; extra == \"docs\"",
+          "sphinxext-opengraph; extra == \"docs\"",
+          "olefile; extra == \"fpx\"",
+          "olefile; extra == \"mic\"",
+          "arro3-compute; extra == \"test-arrow\"",
+          "arro3-core; extra == \"test-arrow\"",
+          "nanoarrow; extra == \"test-arrow\"",
+          "pyarrow; extra == \"test-arrow\"",
+          "coverage>=7.4.2; extra == \"tests\"",
+          "defusedxml; extra == \"tests\"",
+          "markdown2; extra == \"tests\"",
+          "olefile; extra == \"tests\"",
+          "packaging; extra == \"tests\"",
+          "pytest; extra == \"tests\"",
+          "pytest-cov; extra == \"tests\"",
+          "pytest-timeout; extra == \"tests\"",
+          "pytest-xdist; extra == \"tests\"",
+          "setuptools; extra == \"tests\"",
+          "trove-classifiers>=2024.10.12; extra == \"tests\"",
+          "defusedxml; extra == \"xmp\""
+        ],
+        "requires_python": ">=3.11",
+        "project_url": [
+          "Release notes, https://pillow.readthedocs.io/en/stable/releasenotes/index.html",
+          "Changelog, https://github.com/python-pillow/Pillow/releases",
+          "Documentation, https://pillow.readthedocs.io",
+          "Funding, https://github.com/sponsors/python-pillow",
+          "Homepage, https://python-pillow.org",
+          "Mastodon, https://fosstodon.org/@pillow",
+          "Security, https://pillow.readthedocs.io/en/stable/handbook/security.html",
+          "Source, https://github.com/python-pillow/Pillow"
+        ],
+        "provides_extra": [
+          "docs",
+          "fpx",
+          "mic",
+          "test-arrow",
+          "tests",
+          "xmp"
+        ]
+      },
+      "metadata_location": "/home/pi/ambientsense-lilac15/.venv/lib/python3.13/site-packages/pillow-13.1.0.dist-info",
+      "installer": "pip",
+      "requested": true
+    },
+    {
+      "metadata": {
+        "metadata_version": "2.4",
+        "name": "typing_extensions",
+        "version": "4.16.0",
+        "summary": "Backported and Experimental Type Hints for Python 3.9+",
+        "description": "# Typing Extensions\n\n[![Chat at https://gitter.im/python/typing](https://badges.gitter.im/python/typing.svg)](https://gitter.im/python/typing)\n\n[Documentation](https://typing-extensions.readthedocs.io/en/latest/#) –\n[PyPI](https://pypi.org/project/typing-extensions/)\n\n## Overview\n\nThe `typing_extensions` module serves two related purposes:\n\n- Enable use of new type system features on older Python versions. For example,\n  `typing.TypeGuard` is new in Python 3.10, but `typing_extensions` allows\n  users on previous Python versions to use it too.\n- Enable experimentation with new type system PEPs before they are accepted and\n  added to the `typing` module.\n\n`typing_extensions` is treated specially by static type checkers such as\nmypy and pyright. Objects defined in `typing_extensions` are treated the same\nway as equivalent forms in `typing`.\n\n`typing_extensions` uses\n[Semantic Versioning](https://semver.org/). The\nmajor version will be incremented only for backwards-incompatible changes.\nTherefore, it's safe to depend\non `typing_extensions` like this: `typing_extensions ~=x.y`,\nwhere `x.y` is the first version that includes all features you need.\n[This](https://packaging.python.org/en/latest/specifications/version-specifiers/#compatible-release)\nis equivalent to `typing_extensions >=x.y, <(x+1)`. Do not depend on `~= x.y.z`\nunless you really know what you're doing; that defeats the purpose of\nsemantic versioning.\n\n## Included items\n\nSee [the documentation](https://typing-extensions.readthedocs.io/en/latest/#) for a\ncomplete listing of module contents.\n\n## Contributing\n\nSee [CONTRIBUTING.md](https://github.com/python/typing_extensions/blob/main/CONTRIBUTING.md)\nfor how to contribute to `typing_extensions`.\n\n",
+        "description_content_type": "text/markdown",
+        "keywords": [
+          "annotations",
+          "backport",
+          "checker",
+          "checking",
+          "function",
+          "hinting",
+          "hints",
+          "type",
+          "typechecking",
+          "typehinting",
+          "typehints",
+          "typing"
+        ],
+        "author_email": "\"Guido van Rossum, Jukka Lehtosalo, Łukasz Langa, Michael Lee\" <levkivskyi@gmail.com>",
+        "license_expression": "PSF-2.0",
+        "license_file": [
+          "LICENSE"
+        ],
+        "classifier": [
+          "Development Status :: 5 - Production/Stable",
+          "Environment :: Console",
+          "Intended Audience :: Developers",
+          "Operating System :: OS Independent",
+          "Programming Language :: Python :: 3",
+          "Programming Language :: Python :: 3 :: Only",
+          "Programming Language :: Python :: 3.9",
+          "Programming Language :: Python :: 3.10",
+          "Programming Language :: Python :: 3.11",
+          "Programming Language :: Python :: 3.12",
+          "Programming Language :: Python :: 3.13",
+          "Programming Language :: Python :: 3.14",
+          "Programming Language :: Python :: 3.15",
+          "Topic :: Software Development"
+        ],
+        "requires_python": ">=3.9",
+        "project_url": [
+          "Bug Tracker, https://github.com/python/typing_extensions/issues",
+          "Changes, https://github.com/python/typing_extensions/blob/main/CHANGELOG.md",
+          "Documentation, https://typing-extensions.readthedocs.io/",
+          "Home, https://github.com/python/typing_extensions",
+          "Q & A, https://github.com/python/typing/discussions",
+          "Repository, https://github.com/python/typing_extensions"
+        ]
+      },
+      "metadata_location": "/home/pi/ambientsense-lilac15/.venv/lib/python3.13/site-packages/typing_extensions-4.16.0.dist-info",
+      "installer": "pip",
+      "requested": false
+    },
+    {
+      "metadata": {
+        "metadata_version": "2.4",
+        "name": "PyYAML",
+        "version": "6.0.5",
+        "dynamic": [
+          "author",
+          "author-email",
+          "classifier",
+          "description",
+          "download-url",
+          "home-page",
+          "license",
+          "license-file",
+          "platform",
+          "project-url",
+          "requires-python",
+          "summary"
+        ],
+        "platform": [
+          "Any"
+        ],
+        "summary": "YAML parser and emitter for Python",
+        "description": "YAML is a data serialization format designed for human readability\nand interaction with scripting languages.  PyYAML is a YAML parser\nand emitter for Python.\n\nPyYAML features a complete YAML 1.1 parser, Unicode support, pickle\nsupport, capable extension API, and sensible error messages.  PyYAML\nsupports standard YAML tags and provides Python-specific tags that\nallow to represent an arbitrary Python object.\n\nPyYAML is applicable for a broad range of tasks from complex\nconfiguration files to object serialization and persistence.\n",
+        "home_page": "https://pyyaml.org/",
+        "download_url": "https://pypi.org/project/PyYAML/",
+        "author": "Kirill Simonov",
+        "author_email": "xi@resolvent.net",
+        "license": "MIT",
+        "license_file": [
+          "LICENSE"
+        ],
+        "classifier": [
+          "Development Status :: 5 - Production/Stable",
+          "Intended Audience :: Developers",
+          "License :: OSI Approved :: MIT License",
+          "Operating System :: OS Independent",
+          "Programming Language :: Cython",
+          "Programming Language :: Python",
+          "Programming Language :: Python :: 3",
+          "Programming Language :: Python :: 3.10",
+          "Programming Language :: Python :: 3.11",
+          "Programming Language :: Python :: 3.12",
+          "Programming Language :: Python :: 3.13",
+          "Programming Language :: Python :: 3.14",
+          "Programming Language :: Python :: 3.15",
+          "Programming Language :: Python :: Implementation :: CPython",
+          "Programming Language :: Python :: Implementation :: PyPy",
+          "Topic :: Software Development :: Libraries :: Python Modules",
+          "Topic :: Text Processing :: Markup"
+        ],
+        "requires_python": ">=3.10",
+        "project_url": [
+          "Bug Tracker, https://github.com/yaml/pyyaml/issues",
+          "CI, https://github.com/yaml/pyyaml/actions",
+          "Documentation, https://pyyaml.org/wiki/PyYAMLDocumentation",
+          "Mailing lists, http://lists.sourceforge.net/lists/listinfo/yaml-core",
+          "Source Code, https://github.com/yaml/pyyaml"
+        ]
+      },
+      "metadata_location": "/home/pi/ambientsense-lilac15/.venv/lib/python3.13/site-packages/pyyaml-6.0.5.dist-info",
+      "installer": "pip",
+      "requested": true
+    },
+    {
+      "metadata": {
+        "metadata_version": "2.4",
+        "name": "adafruit-circuitpython-connectionmanager",
+        "version": "3.1.8",
+        "dynamic": [
+          "license-file"
+        ],
+        "summary": "A urllib3.poolmanager/urllib3.connectionpool-like library for managing sockets and connections",
+        "description": "Introduction\n============\n\n\n.. image:: https://readthedocs.org/projects/adafruit-circuitpython-connectionmanager/badge/?version=latest\n    :target: https://docs.circuitpython.org/projects/connectionmanager/en/latest/\n    :alt: Documentation Status\n\n\n.. image:: https://raw.githubusercontent.com/adafruit/Adafruit_CircuitPython_Bundle/main/badges/adafruit_discord.svg\n    :target: https://adafru.it/discord\n    :alt: Discord\n\n\n.. image:: https://github.com/adafruit/Adafruit_CircuitPython_ConnectionManager/workflows/Build%20CI/badge.svg\n    :target: https://github.com/adafruit/Adafruit_CircuitPython_ConnectionManager/actions\n    :alt: Build Status\n\n\n.. image:: https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json\n    :target: https://github.com/astral-sh/ruff\n    :alt: Code Style: Ruff\n\nA urllib3.poolmanager/urllib3.connectionpool-like library for managing sockets and connections\n\n\nDependencies\n=============\nThis driver depends on:\n\n* `Adafruit CircuitPython <https://github.com/adafruit/circuitpython>`_\n\nPlease ensure all dependencies are available on the CircuitPython filesystem.\nThis is easily achieved by downloading\n`the Adafruit library and driver bundle <https://circuitpython.org/libraries>`_\nor individual libraries can be installed using\n`circup <https://github.com/adafruit/circup>`_.\n\n`Purchase one from the Adafruit shop <http://www.adafruit.com/products/>`_\n\nInstalling from PyPI\n=====================\nOn supported GNU/Linux systems like the Raspberry Pi, you can install the driver locally `from\nPyPI <https://pypi.org/project/adafruit-circuitpython-connectionmanager/>`_.\nTo install for current user:\n\n.. code-block:: shell\n\n    pip3 install adafruit-circuitpython-connectionmanager\n\nTo install system-wide (this may be required in some cases):\n\n.. code-block:: shell\n\n    sudo pip3 install adafruit-circuitpython-connectionmanager\n\nTo install in a virtual environment in your current project:\n\n.. code-block:: shell\n\n    mkdir project-name && cd project-name\n    python3 -m venv .venv\n    source .env/bin/activate\n    pip3 install adafruit-circuitpython-connectionmanager\n\nInstalling to a Connected CircuitPython Device with Circup\n==========================================================\n\nMake sure that you have ``circup`` installed in your Python environment.\nInstall it with the following command if necessary:\n\n.. code-block:: shell\n\n    pip3 install circup\n\nWith ``circup`` installed and your CircuitPython device connected use the\nfollowing command to install:\n\n.. code-block:: shell\n\n    circup install adafruit_connection_manager\n\nOr the following command to update an existing version:\n\n.. code-block:: shell\n\n    circup update\n\nUsage Example\n=============\n\nThis library is used internally by libraries like `Adafruit_CircuitPython_Requests\n<https://github.com/adafruit/Adafruit_CircuitPython_Requests>`_ and `Adafruit_CircuitPython_MiniMQTT\n<https://github.com/adafruit/Adafruit_CircuitPython_MiniMQTT>`_\n\nUsage examples are within the `examples` subfolder of this library.\n\nDocumentation\n=============\nAPI documentation for this library can be found on `Read the Docs <https://docs.circuitpython.org/projects/connectionmanager/en/latest/>`_.\n\nFor information on building library documentation, please check out\n`this guide <https://learn.adafruit.com/creating-and-sharing-a-circuitpython-library/sharing-our-docs-on-readthedocs#sphinx-5-1>`_.\n\nContributing\n============\n\nContributions are welcome! Please read our `Code of Conduct\n<https://github.com/adafruit/Adafruit_CircuitPython_ConnectionManager/blob/HEAD/CODE_OF_CONDUCT.md>`_\nbefore contributing to help this project stay welcoming.\n",
+        "description_content_type": "text/x-rst",
+        "keywords": [
+          "adafruit",
+          "blinka",
+          "circuitpython",
+          "micropython",
+          "connectionmanager",
+          "sockets",
+          "networking"
+        ],
+        "author_email": "Adafruit Industries <circuitpython@adafruit.com>",
+        "license_expression": "MIT",
+        "license_file": [
+          "LICENSE"
+        ],
+        "classifier": [
+          "Intended Audience :: Developers",
+          "Topic :: Software Development :: Libraries",
+          "Topic :: Software Development :: Embedded Systems",
+          "Topic :: System :: Hardware",
+          "Programming Language :: Python :: 3"
+        ],
+        "requires_dist": [
+          "Adafruit-Blinka"
+        ],
+        "project_url": [
+          "Homepage, https://github.com/adafruit/Adafruit_CircuitPython_ConnectionManager"
+        ],
+        "provides_extra": [
+          "optional"
+        ]
+      },
+      "metadata_location": "/home/pi/ambientsense-lilac15/.venv/lib/python3.13/site-packages/adafruit_circuitpython_connectionmanager-3.1.8.dist-info",
+      "installer": "pip",
+      "requested": false
+    },
+    {
+      "metadata": {
+        "metadata_version": "2.4",
+        "name": "smbus2",
+        "version": "0.6.1",
+        "dynamic": [
+          "author",
+          "author-email",
+          "classifier",
+          "description",
+          "description-content-type",
+          "home-page",
+          "keywords",
+          "license",
+          "license-file",
+          "provides-extra",
+          "summary"
+        ],
+        "summary": "smbus2 is a drop-in replacement for smbus-cffi/smbus-python in pure Python",
+        "description": "# smbus2\nA drop-in replacement for smbus-cffi/smbus-python in pure Python\n\n[![Build Status](https://github.com/kplindegaard/smbus2/actions/workflows/python-build-test.yml/badge.svg?branch=master)](https://github.com/kplindegaard/smbus2/actions/workflows/python-build-test.yml)\n[![Documentation Status](https://readthedocs.org/projects/smbus2/badge/?version=latest)](http://smbus2.readthedocs.io/en/latest/?badge=latest)\n![CodeQL](https://github.com/kplindegaard/smbus2/actions/workflows/codeql-analysis.yml/badge.svg?branch=master)\n[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=kplindegaard_smbus2&metric=alert_status)](https://sonarcloud.io/dashboard?id=kplindegaard_smbus2)\n\n![Python Versions](https://img.shields.io/pypi/pyversions/smbus2.svg)\n[![PyPi Version](https://img.shields.io/pypi/v/smbus2.svg)](https://pypi.org/project/smbus2/)\n[![PyPI - Downloads](https://img.shields.io/pypi/dm/smbus2)](https://pypi.org/project/smbus2/)\n\n# Introduction\n\nsmbus2 is a pure Python, drop-in replacement for the `python-smbus` / `python3-smbus` Linux SMBus bindings.\n\nIt was designed with two goals in mind:\n\n1. Provide an interface that is familiar to users of `smbus`.\n2. Support more complete Linux I2C/SMBus functionality, including features such as `i2c_rdwr`.\n\nCurrently supported features are:\n\n* Get i2c capabilities (I2C_FUNCS)\n* SMBus Packet Error Checking (PEC) support\n* read_byte\n* write_byte\n* read_byte_data\n* write_byte_data\n* read_word_data\n* write_word_data\n* read_i2c_block_data\n* write_i2c_block_data\n* write_quick\n* process_call\n* read_block_data\n* write_block_data\n* block_process_call\n* i2c_rdwr - *combined write/read transactions with repeated start*\n\nIt is developed on Python 2.7 but works without any modifications in Python 3.X too.\n\nMore information about updates and general changes are recorded in the [change log](https://github.com/kplindegaard/smbus2/blob/master/CHANGELOG.md).\n\n# SMBus code examples\n\nsmbus2 installs next to smbus as the package, so it's not really a 100% replacement. You must change the module name.\n\n## Example 1a: Read a byte\n\n```python\nfrom smbus2 import SMBus\n\n# Open i2c bus 1 and read one byte from address 80, offset 0\nbus = SMBus(1)\nb = bus.read_byte_data(80, 0)\nprint(b)\nbus.close()\n```\n\n## Example 1b: Read a byte using 'with'\n\nThis is the very same example but safer to use since the smbus will be closed automatically when exiting the with block.\n\n```python\nfrom smbus2 import SMBus\n\nwith SMBus(1) as bus:\n    b = bus.read_byte_data(80, 0)\n    print(b)\n```\n\n## Example 1c: Read a byte with PEC enabled\n\nSame example with Packet Error Checking enabled.\n\n```python\nfrom smbus2 import SMBus\n\nwith SMBus(1) as bus:\n    bus.pec = 1  # Enable PEC\n    b = bus.read_byte_data(80, 0)\n    print(b)\n```\n\n## Example 2: Read a block of data\n\nYou can read up to 32 bytes at once.\n\n```python\nfrom smbus2 import SMBus\n\nwith SMBus(1) as bus:\n    # Read a block of 16 bytes from address 80, offset 0\n    block = bus.read_i2c_block_data(80, 0, 16)\n    # Returned value is a list of 16 bytes\n    print(block)\n```\n\n## Example 3: Write a byte\n\n```python\nfrom smbus2 import SMBus\n\nwith SMBus(1) as bus:\n    # Write a byte to address 80, offset 0\n    data = 45\n    bus.write_byte_data(80, 0, data)\n```\n\n## Example 4: Write a block of data\n\nIt is possible to write 32 bytes at the time, but I have found that error-prone. Write less and add a delay in between if you run into trouble.\n\n```python\nfrom smbus2 import SMBus\n\nwith SMBus(1) as bus:\n    # Write a block of 8 bytes to address 80 from offset 0\n    data = [1, 2, 3, 4, 5, 6, 7, 8]\n    bus.write_i2c_block_data(80, 0, data)\n```\n\n# I2C\n\nStarting with v0.2, the smbus2 library also has support for combined read and write transactions. *i2c_rdwr* is not really a SMBus feature but comes in handy when the master needs to:\n\n1. read or write bulks of data larger than SMBus' 32 bytes limit.\n1. write some data and then read from the slave with a repeated start and no stop bit between.\n\nEach operation is represented by a *i2c_msg* message object.\n\n\n## Example 5: Single i2c_rdwr\n\n```python\nfrom smbus2 import SMBus, i2c_msg\n\nwith SMBus(1) as bus:\n    # Read 64 bytes from address 80\n    msg = i2c_msg.read(80, 64)\n    bus.i2c_rdwr(msg)\n    \n    # Write a single byte to address 80\n    msg = i2c_msg.write(80, [65])\n    bus.i2c_rdwr(msg)\n    \n    # Write some bytes to address 80\n    msg = i2c_msg.write(80, [65, 66, 67, 68])\n    bus.i2c_rdwr(msg)\n```\n\n## Example 6: Dual i2c_rdwr\n\nTo perform dual operations just add more i2c_msg instances to the bus call:\n\n```python\nfrom smbus2 import SMBus, i2c_msg\n\n# Single transaction writing two bytes then read two at address 80\nwrite = i2c_msg.write(80, [40, 50])\nread = i2c_msg.read(80, 2)\nwith SMBus(1) as bus:\n    bus.i2c_rdwr(write, read)\n```\n\n## Example 7: Access i2c_msg data\n\nAll data is contained in the i2c_msg instances. Here are some data access alternatives.\n\n```python\n# 1: Convert message content to list\nmsg = i2c_msg.write(60, [1, 2, 3, 4, 5, 6, 7, 8, 9, 10])\ndata = list(msg)  # data = [1, 2, 3, ...]\nprint(len(data))  # => 10\n\n# 2: i2c_msg is iterable\nfor value in msg:\n    print(value)\n\n# 3: Through i2c_msg properties\nfor k in range(msg.len):\n    print(msg.buf[k])\n```\n\n# Installation instructions\n\nFrom [PyPi](https://pypi.org/) with `pip`:\n\n```bash\npip install smbus2\n```\n\nFrom [conda-forge](https://anaconda.org/conda-forge) using `conda`:\n\n```bash\nconda install -c conda-forge smbus2\n```\n\nInstallation from source code is straight forward:\n\n```bash\npython setup.py install\n```\n",
+        "description_content_type": "text/markdown",
+        "keywords": [
+          "smbus",
+          "smbus2",
+          "python",
+          "i2c",
+          "raspberrypi",
+          "linux"
+        ],
+        "home_page": "https://github.com/kplindegaard/smbus2",
+        "author": "Karl-Petter Lindegaard",
+        "author_email": "kp.lindegaard@gmail.com",
+        "license": "MIT",
+        "license_file": [
+          "LICENSE"
+        ],
+        "classifier": [
+          "Development Status :: 4 - Beta",
+          "Topic :: Utilities",
+          "License :: OSI Approved :: MIT License",
+          "Programming Language :: Python :: 2",
+          "Programming Language :: Python :: 2.7",
+          "Programming Language :: Python :: 3",
+          "Programming Language :: Python :: 3.6",
+          "Programming Language :: Python :: 3.7",
+          "Programming Language :: Python :: 3.8",
+          "Programming Language :: Python :: 3.9",
+          "Programming Language :: Python :: 3.10",
+          "Programming Language :: Python :: 3.11",
+          "Programming Language :: Python :: 3.12",
+          "Programming Language :: Python :: 3.13",
+          "Programming Language :: Python :: 3.14"
+        ],
+        "requires_dist": [
+          "sphinx>=7; extra == \"docs\"",
+          "sphinx-rtd-theme; extra == \"docs\"",
+          "flake8; extra == \"qa\""
+        ],
+        "provides_extra": [
+          "docs",
+          "qa"
+        ]
+      },
+      "metadata_location": "/home/pi/ambientsense-lilac15/.venv/lib/python3.13/site-packages/smbus2-0.6.1.dist-info",
+      "installer": "pip",
+      "requested": true
+    },
+    {
+      "metadata": {
+        "metadata_version": "2.4",
+        "name": "gpiod",
+        "version": "2.6.0",
+        "dynamic": [
+          "license-file"
+        ],
+        "platform": [
+          "linux"
+        ],
+        "summary": "Python bindings for libgpiod",
+        "description": "# gpiod\n\nThese are the official Python bindings for [libgpiod](https://git.kernel.org/pub/scm/libs/libgpiod/libgpiod.git/about/).\n\nBoth GIL-enabled and free-threaded CPython are supported.\n\nThe Python bindings, much like the C API they wrap, are not thread-safe and do\nrequire external synchronization by the caller to serialize access to objects\nshared across threads.\n\nThe gpiod library has been vendored into this package for your convenience and\nthis version of gpiod is independent from your system package.\n\nBinary wheels are provided for some platforms. The source package requires python3-dev.\n\n## Rationale\n\nThe new character device interface guarantees all allocated resources are\nfreed after closing the device file descriptor and adds several new features\nthat are not present in the obsolete sysfs interface (like event polling,\nsetting/reading multiple values at once or open-source and open-drain GPIOs).\n\nUnfortunately interacting with the linux device file can no longer be done\nusing only standard command-line tools. This is the reason for creating a\nlibrary encapsulating the cumbersome, ioctl-based kernel-userspace interaction\nin a set of convenient functions and opaque data structures.\n\n## Breaking Changes\n\nAs of v2.0.2 we have replaced the unofficial, pure-Python \"gpiod\". The official\ngpiod is not backwards compatible.\n\nYou should ensure you specify at least v2.0.2 for the official API. Versions\n1.5.4 and prior are the deprecated, unofficial, pure-Python bindings.\n\n## Installing\n\nYou will need `python3-dev`, on Debian/Ubuntu you can install this with:\n\n```\nsudo apt install python3-dev\n```\n\nAnd then install gpiod with:\n\n```\npip install gpiod\n```\n\nYou can optionally depend upon your system gpiod by installing with:\n\n```\nLINK_SYSTEM_LIBGPIOD=1 pip install gpiod\n```\n\nIf you still need the deprecated pure-Python bindings, install with:\n\n```\npip install gpiod==1.5.4\n```\n\n## Examples\n\nCheck a GPIO chip character device exists:\n\n```python\nimport gpiod\n\ngpiod.is_gpiochip_device(\"/dev/gpiochip0\")\n\n```\n\nGet information about a GPIO chip character device:\n\n```python\nimport gpiod\n\nwith gpiod.Chip(\"/dev/gpiochip0\") as chip:\n    info = chip.get_info()\n    print(f\"{info.name} [{info.label}] ({info.num_lines} lines)\")\n```\n\nBlink an LED, or toggling a GPIO line:\n\n```python\nimport time\n\nfrom gpiod.line import Direction, Value\n\nLINE = 5\n\nwith gpiod.request_lines(\n    \"/dev/gpiochip0\",\n    consumer=\"blink-example\",\n    config={\n        LINE: gpiod.LineSettings(\n            direction=Direction.OUTPUT, output_value=Value.ACTIVE\n        )\n    },\n) as request:\n    while True:\n        request.set_value(LINE, Value.ACTIVE)\n        time.sleep(1)\n        request.set_value(LINE, Value.INACTIVE)\n        time.sleep(1)\n```\n\n## Testing\n\nThe test suite for the python bindings can be run by calling:\n\n```\npython -B -m tests\n```\n\nfrom the `libgpiod/bindings/python` directory as root (necessary to be able\nto create the **gpio-sims** used for testing).\n\n## Linting/Formatting\n\nWhen making changes, ensure type checks and linting still pass:\n\n```\npython3 -m venv venv\n. venv/bin/activate\npip install --group lint\nmypy; ruff format; ruff check\n```\n\nNote that pip >=25.1 is necessary for `--group` support.\n\nIdeally the gpiod library will continue to pass strict checks:\n\n```\nmypy --strict\n```\n",
+        "description_content_type": "text/markdown",
+        "author_email": "Bartosz Golaszewski <brgl@bgdev.pl>",
+        "license_expression": "LGPL-2.1-or-later",
+        "license_file": [
+          "LICENSE"
+        ],
+        "classifier": [
+          "Development Status :: 5 - Production/Stable",
+          "Operating System :: POSIX :: Linux",
+          "Typing :: Typed",
+          "Programming Language :: Python",
+          "Programming Language :: Python :: 3",
+          "Programming Language :: Python :: 3 :: Only",
+          "Programming Language :: Python :: 3.10",
+          "Programming Language :: Python :: 3.11",
+          "Programming Language :: Python :: 3.12",
+          "Programming Language :: Python :: 3.13",
+          "Programming Language :: Python :: 3.14",
+          "Programming Language :: Python :: 3.15",
+          "Programming Language :: Python :: Free Threading :: 3 - Stable"
+        ],
+        "requires_python": ">=3.10",
+        "project_url": [
+          "Homepage, https://git.kernel.org/pub/scm/libs/libgpiod/libgpiod.git",
+          "Issues, https://github.com/brgl/libgpiod/issues/",
+          "Changelog, https://github.com/brgl/libgpiod/blob/master/bindings/python/CHANGELOG.md"
+        ]
+      },
+      "metadata_location": "/home/pi/ambientsense-lilac15/.venv/lib/python3.13/site-packages/gpiod-2.6.0.dist-info",
+      "installer": "pip",
+      "requested": true
+    },
+    {
+      "metadata": {
+        "metadata_version": "2.4",
+        "name": "adafruit-circuitpython-busdevice",
+        "version": "5.2.17",
+        "dynamic": [
+          "license-file"
+        ],
+        "summary": "CircuitPython bus device classes to manage bus sharing.",
+        "description": "Adafruit CircuitPython BusDevice\n================================\n\n.. image:: https://readthedocs.org/projects/adafruit-circuitpython-busdevice/badge/?version=latest\n    :target: https://docs.circuitpython.org/projects/busdevice/en/latest/\n    :alt: Documentation Status\n\n.. image:: https://raw.githubusercontent.com/adafruit/Adafruit_CircuitPython_Bundle/main/badges/adafruit_discord.svg\n    :target: https://adafru.it/discord\n    :alt: Discord\n\n.. image:: https://github.com/adafruit/Adafruit_CircuitPython_BusDevice/workflows/Build%20CI/badge.svg\n    :target: https://github.com/adafruit/Adafruit_CircuitPython_BusDevice/actions/\n    :alt: Build Status\n\n.. image:: https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json\n    :target: https://github.com/astral-sh/ruff\n    :alt: Code Style: Ruff\n\nThe ``I2CDevice`` and ``SPIDevice`` helper classes make managing transaction state\non a bus easy. For example, they manage locking the bus to prevent other\nconcurrent access. For SPI devices, it manages the chip select and protocol\nchanges such as mode. For I2C, it manages the device address.\n\n.. _bus_device_installation:\n\n.. note:: On microcontroller boards using CircuitPython v6.3.0 or newer, the firmware\n    may already have the ``adafruit_bus_device`` package builtin, thus there may be no\n    need to add this package to your CIRCUITPY drive's \"lib\" directory. If both the\n    builtin and add-on ``adafruit_bus_device`` packages are present, then some\n    libraries that require this package *might* have problems importing it.\n\n    Please check the `CircuitPython documentation's \"module support matrix\"\n    <https://docs.circuitpython.org/en/latest/shared-bindings/support_matrix.html>`_\n    to make sure that your board's firmware does include the builtin ``adafruit_bus_device``\n    package.\n\nOn supported GNU/Linux systems like the Raspberry Pi, you can install the driver locally `from\nPyPI <https://pypi.org/project/adafruit-circuitpython-busdevice/>`_. To install for current user:\n\n.. code-block:: shell\n\n    pip3 install adafruit-circuitpython-busdevice\n\nTo install system-wide (this may be required in some cases):\n\n.. code-block:: shell\n\n    sudo pip3 install adafruit-circuitpython-busdevice\n\nTo install in a virtual environment in your current project:\n\n.. code-block:: shell\n\n    mkdir project-name && cd project-name\n    python3 -m venv .venv\n    source .venv/bin/activate\n    pip3 install adafruit-circuitpython-busdevice\n\nUsage Example\n=============\n\nSee examples/read_register_i2c.py and examples/read_register_spi.py for examples of the module's usage.\n\nDocumentation\n=============\n\nAPI documentation for this library can be found on `Read the Docs <https://docs.circuitpython.org/projects/busdevice/en/latest/>`_.\n\nFor information on building library documentation, please check out `this guide <https://learn.adafruit.com/creating-and-sharing-a-circuitpython-library/sharing-our-docs-on-readthedocs#sphinx-5-1>`_.\n\nContributing\n============\n\nContributions are welcome! Please read our `Code of Conduct\n<https://github.com/adafruit/Adafruit_CircuitPython_BusDevice/blob/main/CODE_OF_CONDUCT.md>`_\nbefore contributing to help this project stay welcoming.\n",
+        "description_content_type": "text/x-rst",
+        "keywords": [
+          "adafruit",
+          "spi",
+          "i2c",
+          "bus",
+          "device",
+          "micropython",
+          "circuitpython"
+        ],
+        "author_email": "Adafruit Industries <circuitpython@adafruit.com>",
+        "license_expression": "MIT",
+        "license_file": [
+          "LICENSE"
+        ],
+        "classifier": [
+          "Intended Audience :: Developers",
+          "Topic :: Software Development :: Libraries",
+          "Topic :: Software Development :: Embedded Systems",
+          "Topic :: System :: Hardware",
+          "Programming Language :: Python :: 3"
+        ],
+        "requires_dist": [
+          "Adafruit-Blinka>=7.0.0",
+          "adafruit-circuitpython-typing"
+        ],
+        "project_url": [
+          "Homepage, https://github.com/adafruit/Adafruit_CircuitPython_BusDevice"
+        ],
+        "provides_extra": [
+          "optional"
+        ]
+      },
+      "metadata_location": "/home/pi/ambientsense-lilac15/.venv/lib/python3.13/site-packages/adafruit_circuitpython_busdevice-5.2.17.dist-info",
+      "installer": "pip",
+      "requested": false
+    },
+    {
+      "metadata": {
+        "metadata_version": "2.0",
+        "name": "pyserial",
+        "version": "3.5",
+        "platform": [
+          "any"
+        ],
+        "summary": "Python Serial Port Extension",
+        "description": "Python Serial Port Extension for Win32, OSX, Linux, BSD, Jython, IronPython\n\nStable:\n\n- Documentation: http://pythonhosted.org/pyserial/\n- Download Page: https://pypi.python.org/pypi/pyserial\n\nLatest:\n\n- Documentation: http://pyserial.readthedocs.io/en/latest/\n- Project Homepage: https://github.com/pyserial/pyserial\n\n\n",
+        "home_page": "https://github.com/pyserial/pyserial",
+        "author": "Chris Liechti",
+        "author_email": "cliechti@gmx.net",
+        "license": "BSD",
+        "classifier": [
+          "Development Status :: 5 - Production/Stable",
+          "Intended Audience :: Developers",
+          "Intended Audience :: End Users/Desktop",
+          "License :: OSI Approved :: BSD License",
+          "Natural Language :: English",
+          "Operating System :: POSIX",
+          "Operating System :: Microsoft :: Windows",
+          "Operating System :: MacOS :: MacOS X",
+          "Programming Language :: Python",
+          "Programming Language :: Python :: 2",
+          "Programming Language :: Python :: 2.7",
+          "Programming Language :: Python :: 3",
+          "Programming Language :: Python :: 3.4",
+          "Programming Language :: Python :: 3.5",
+          "Programming Language :: Python :: 3.6",
+          "Programming Language :: Python :: 3.7",
+          "Programming Language :: Python :: 3.8",
+          "Topic :: Communications",
+          "Topic :: Software Development :: Libraries",
+          "Topic :: Software Development :: Libraries :: Python Modules",
+          "Topic :: Terminals :: Serial"
+        ],
+        "requires_dist": [
+          "hidapi; extra == 'cp2110'"
+        ],
+        "provides_extra": [
+          "cp2110",
+          "cp2110"
+        ]
+      },
+      "metadata_location": "/home/pi/ambientsense-lilac15/.venv/lib/python3.13/site-packages/pyserial-3.5.dist-info",
+      "installer": "pip",
+      "requested": false
+    },
+    {
+      "metadata": {
+        "metadata_version": "2.4",
+        "name": "lgpio",
+        "version": "0.2.2.0",
+        "dynamic": [
+          "author",
+          "author-email",
+          "classifier",
+          "description",
+          "description-content-type",
+          "download-url",
+          "home-page",
+          "keywords",
+          "license",
+          "license-file",
+          "maintainer",
+          "maintainer-email",
+          "summary"
+        ],
+        "summary": "Linux SBC GPIO module",
+        "description": "# lgpio Package\n\nlgpio is a module for Linux Single Board Computers (SBC) which allows control of the General Purpose Input Outputs (GPIO).\n\n## Features\n\n* reading and writing GPIO singly and in groups\n* software timed PWM and waves\n* callbacks on GPIO level change\n* notifications via pipe on GPIO level change\n* I2C wrapper\n* SPI wrapper\n* serial link wrapper\n\n## Installation\n\npypy can not handle Linux libraries properly at the moment.\n\nYou need to install the lgpio module from the lg archive.\n\nSee http://abyz.me.uk/lg/download.html\n\n",
+        "description_content_type": "text/markdown",
+        "keywords": [
+          "linux",
+          "sbc",
+          "gpio"
+        ],
+        "home_page": "http://abyz.me.uk/lg/py_lgpio.html",
+        "download_url": "http://abyz.me.uk/lg/lg.zip",
+        "author": "joan",
+        "author_email": "joan@abyz.me.uk",
+        "maintainer": "joan",
+        "maintainer_email": "joan@abyz.me.uk",
+        "license": "unlicense.org",
+        "license_file": [
+          "LICENSE"
+        ],
+        "classifier": [
+          "Programming Language :: Python :: 3"
+        ]
+      },
+      "metadata_location": "/home/pi/ambientsense-lilac15/.venv/lib/python3.13/site-packages/lgpio-0.2.2.0.dist-info",
+      "installer": "pip",
+      "requested": true
+    },
+    {
+      "metadata": {
+        "metadata_version": "2.4",
+        "name": "RPi.GPIO",
+        "version": "0.7.1",
+        "dynamic": [
+          "author",
+          "author-email",
+          "classifier",
+          "description",
+          "home-page",
+          "keywords",
+          "license",
+          "license-file",
+          "summary"
+        ],
+        "summary": "A module to control Raspberry Pi GPIO channels",
+        "description": "This package provides a Python module to control the GPIO on a Raspberry Pi.\n\nNote that this module is unsuitable for real-time or timing critical applications.  This is because you\ncan not predict when Python will be busy garbage collecting.  It also runs under the Linux kernel which\nis not suitable for real time applications - it is multitasking O/S and another process may be given\npriority over the CPU, causing jitter in your program.  If you are after true real-time performance and\npredictability, buy yourself an Arduino http://www.arduino.cc !\n\nNote that the current release does not support SPI, I2C, hardware PWM or serial functionality on the RPi yet.\nThis is planned for the near future - watch this space!  One-wire functionality is also planned.\n\nAlthough hardware PWM is not available yet, software PWM is available to use on all channels.\n\nFor examples and documentation, visit http://sourceforge.net/p/raspberry-gpio-python/wiki/Home/\n\nChange Log\n==========\n\n0.7.1\n-------\n- Better RPi board + peri_addr detection (issue 190 / 191)\n- Fix PyEval_InitThreads deprecation warning for Python 3.9 (issue 188)\n- Fix build using GCC 10 (issue 187)\n- Fix docstrings to not include licence\n- Remove Debian/Raspbian stretch packaging support\n- Use setuptools instead of distutils\n- Added detection of Zero 2 W\n- Tested and working with Python 2.7, 3.7, 3.8, 3.9, 3.10\n\n0.7.0\n-----\n- Updated RPI_INFO to include RPi 4B\n- Fixed pull up/down for Pi4 (issue 168)\n- Fix spelling mistake in docstrings\n- Tested and working on Raspbian Buster + Python 3.8.0b2\n- Fix board detection for aarch64 (Issues 161 / 165)\n- Fix checking mmap return value in c_gpio.c (issue 166)\n\n0.6.5\n-----\n- Fix exception on re-export of /sys/class/gpio/gpioNN\n\n0.6.4\n-----\n- Event cleanup bug (issue 145)\n- Raise exception for duplicate PWM objects (issue 54 - Thijs Schreijer <thijs@thijsschreijer.nl>)\n- Fix build warnings (Issue 146 - Dominik George) \n- test.py runs unchanged for both python 2+3\n- Soft PWM stops running fix (Issues 94, 111, 154)\n- Soft PWM segfault fix (Luke Allen pull request)\n\n0.6.3\n-----\n- Fix code so it builds under PyPy (Gasper Zejn)\n- os.system breaks event detection - Matt Kimball (issue 127)\n\n0.6.2\n-----\n- Rewrote Debian packaging mechanism\n- RPI_INFO reports Pi 3\n- Changed module layout - moved C components to RPi._GPIO\n\n0.6.1\n-----\n- Update RPI_INFO to detect more board types\n- Issue 118 - add_event_detect sometimes gives runtime error with unpriv user \n- Issue 120 - setmode() remembers invalid mode\n\n0.6.0a3\n-------\n- Now uses /dev/gpiomem if available to avoid being run as root\n- Fix warnings with pull up/down on pins 3/5\n- Correct base address on Pi 2 when devicetree is disabled\n- caddr_t error on compile (Issue 109)\n- Error on invalid parameters to setup() (issue 93)\n- Add timeout parameter to wait_for_edge() (issue 91)\n\n0.5.11\n------\n- Fix - pins > 26 missing when using BOARD mode\n- Add getmode()\n- Raise exception when a mix of modes is used\n- GPIO.cleanaup() unsets the current pin mode\n\n0.5.10\n------\n- Issue 95 - support RPi 2 boards\n- Introduce RPI_INFO\n- Deprecate RPI_REVISION\n- Issue 97 - fixed docstring for setup()\n\n0.5.9\n-----\n- Issue 87 - warn about pull up/down on i2c pins\n- Issue 86/75 - wait_for_edge() bugfix\n- Issue 84 - recognise RPi properly when using a custom kernel\n- Issue 90 - cleanup() on a list/tuple of channels\n\n0.5.8\n-----\n- Allow lists/tuples of channels in GPIO.setup()\n- GPIO.output() now allows lists/tuples of values\n- GPIO.wait_for_edge() bug fixes (issue 78)\n\n0.5.7\n-----\n- Issue 67 - speed up repeated calls to GPIO.wait_for_event()\n- Added bouncetime keyword to GPIO.wait_for_event()\n- Added extra edge/interrupt unit tests\n- GPIO.wait_for_event() can now be mixed with GPIO.add_event_detect()\n- Improved cleanups of events\n- Issue 69 resolved\n\n0.5.6\n-----\n- Issue 68 - support for RPi Model B+\n- Fix gpio_function()\n\n0.5.5\n-----\n- Issue 52 - 'unallocate' a channel\n- Issue 35 - use switchbounce with GPIO.event_detected()\n- Refactored events code\n- Rewrote tests to use unittest mechanism and new test board with loopbacks\n- Fixed adding events after a GPIO.cleanup()\n- Issue 64 - misleading /dev/mem permissions error\n- Issue 59 - name collision with PWM constant and class\n\n0.5.4\n-----\n- Changed release status (from alpha to full release)\n- Warn when GPIO.cleanup() used with nothing to clean up (issue 44)\n- Avoid collisions in constants (e.g. HIGH / RISING / PUD_DOWN)\n- Accept BOARD numbers in gpio_function (issue 34)\n- More return values for gpio_function (INPUT, OUTPUT, SPI, I2C, PWM, SERIAL, UNKNOWN)\n- Tidy up docstrings\n- Fix /dev/mem access error with gpio_function\n\n0.5.3a\n------\n- Allow pydoc for non-root users (issue 27)\n- Fix add_event_detect error when run as daemon (issue 32)\n- Simplified exception types\n- Changed from distribute to pip\n\n0.5.2a\n------\n- Added software PWM (experimental)\n- Added switch bounce handling to event callbacks\n- Added channel number parameter to event callbacks (issue 31)\n- Internal refactoring and code tidy up\n\n0.5.1a\n------\n- Fixed callbacks for multiple GPIOs (issue 28)\n\n0.5.0a\n------\n- Added new edge detection events (interrupt handling)\n  - Added add_event_detect()\n  - Added remove_event_detect()\n  - Added add_event_callback()\n  - Added wait_for_edge()\n- Removed old experimental event functions\n  - Removed set_rising_event()\n  - Removed set_falling_event()\n  - Removed set_high_event()\n  - Removed set_low_event()\n- Changed event_detected() for new edge detection functionality\n- input() now returns 0/LOW == False or 1/HIGH == True (integers) instead of False or True (booleans).\n- Fix error on repeated import (issue 3)\n- Change SetupException to a RuntimeError so it can be caught on import (issue 25, Chris Hager <chris@linuxuser.at>)\n- Improved docstrings of functions\n\n0.4.2a\n------\n- Fix for installing on Arch Linux (Python 3.3) (issue 20)\n- Initial value when setting a channel as an output (issue 19)\n\n0.4.1a\n------\n- Added VERSION\n- Permit input() of channels set as outputs (Eric Ptak <trouch@trouch.com>)\n\n0.4.0a\n------\n- Added support for Revision 2 boards\n- Added RPI_REVISION\n- Added cleanup() function and removed automatic reset functionality on program exit\n- Added get_function() to read existing GPIO channel functionality (suggestion from Eric Ptak <trouch@trouch.com>)\n- Added set_rising_event()\n- Added set_falling_event()\n- Added set_high_event()\n- Added set_low_event()\n- Added event_detected()\n- Added test/test.py\n- Converted debian to armhf\n- Fixed C function short_wait() (thanks to Thibault Porteboeuf <thibaultporteboeuf@gmail.com>)\n\n0.3.1a\n------\n- Fixed critical bug with swapped high/low state on outputs\n- Added pull-up / pull-down setup functionality for inputs\n\n0.3.0a\n------\n- Rewritten as a C extension\n- Now uses /dev/mem and SoC registers instead of /sys/class/gpio\n- Faster!\n- Make call to GPIO.setmode() mandatory\n- Added GPIO.HIGH and GPIO.LOW constants\n\n0.2.0\n-----\n- Changed status from alpha to beta\n- Added setmode() to be able to use BCM GPIO 00.nn channel numbers\n- Renamed InvalidPinException to InvalidChannelException\n\n0.1.0\n------\n- Fixed direction bug\n- Added MANIFEST.in (to include missing file)\n- Changed GPIO channel number to pin number\n- Tested and working!\n\n0.0.3a\n------\n- Added GPIO table\n- Refactored\n- Fixed a few critical bugs\n- Still completely untested!\n\n0.0.2a\n------\n- Internal refactoring.  Still completely untested!\n\n0.0.1a\n------\n- First version.  Completely untested until I can get hold of a Raspberry Pi!\n\n",
+        "keywords": [
+          "Raspberry",
+          "Pi",
+          "GPIO"
+        ],
+        "home_page": "http://sourceforge.net/projects/raspberry-gpio-python/",
+        "author": "Ben Croston",
+        "author_email": "ben@croston.org",
+        "license": "MIT",
+        "license_file": [
+          "LICENCE.txt"
+        ],
+        "classifier": [
+          "Development Status :: 5 - Production/Stable",
+          "Operating System :: POSIX :: Linux",
+          "License :: OSI Approved :: MIT License",
+          "Intended Audience :: Developers",
+          "Programming Language :: Python :: 2.7",
+          "Programming Language :: Python :: 3",
+          "Topic :: Software Development",
+          "Topic :: Home Automation",
+          "Topic :: System :: Hardware"
+        ]
+      },
+      "metadata_location": "/home/pi/ambientsense-lilac15/.venv/lib/python3.13/site-packages/rpi_gpio-0.7.1.dist-info",
+      "installer": "pip",
+      "requested": true
+    },
+    {
+      "metadata": {
+        "metadata_version": "2.4",
+        "name": "adafruit-circuitpython-requests",
+        "version": "4.1.19",
+        "dynamic": [
+          "license-file"
+        ],
+        "summary": "A requests-like library for web interfacing",
+        "description": "Introduction\n============\n\n.. image:: https://readthedocs.org/projects/adafruit-circuitpython-requests/badge/?version=latest\n    :target: https://docs.circuitpython.org/projects/requests/en/latest/\n    :alt: Documentation Status\n\n.. image:: https://raw.githubusercontent.com/adafruit/Adafruit_CircuitPython_Bundle/main/badges/adafruit_discord.svg\n    :target: https://adafru.it/discord\n    :alt: Discord\n\n.. image:: https://github.com/adafruit/Adafruit_CircuitPython_Requests/workflows/Build%20CI/badge.svg\n    :target: https://github.com/adafruit/Adafruit_CircuitPython_Requests/actions/\n    :alt: Build Status\n\n.. image:: https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json\n    :target: https://github.com/astral-sh/ruff\n    :alt: Code Style: Ruff\n\nA requests-like library for HTTP commands.\n\n\nDependencies\n=============\nThis driver depends on:\n\n* `Adafruit CircuitPython <https://github.com/adafruit/circuitpython>`_\n* `Adafruit CircuitPython ConnectionManager <https://github.com/adafruit/Adafruit_CircuitPython_ConnectionManager/>`_\n\nPlease ensure all dependencies are available on the CircuitPython filesystem.\nThis is easily achieved by downloading\n`the Adafruit library and driver bundle <https://github.com/adafruit/Adafruit_CircuitPython_Bundle>`_.\n\nInstalling from PyPI\n=====================\nOn supported GNU/Linux systems like the Raspberry Pi, you can install the driver locally `from\nPyPI <https://pypi.org/project/adafruit-circuitpython-requests/>`_. To install for current user:\n\n.. code-block:: shell\n\n    pip3 install adafruit-circuitpython-requests\n\nTo install system-wide (this may be required in some cases):\n\n.. code-block:: shell\n\n    sudo pip3 install adafruit-circuitpython-requests\n\nTo install in a virtual environment in your current project:\n\n.. code-block:: shell\n\n    mkdir project-name && cd project-name\n    python3 -m venv .venv\n    source .venv/bin/activate\n    pip3 install adafruit-circuitpython-requests\n\nUsage Example\n=============\n\nUsage examples are within the `examples` subfolder of this library.\n\nDocumentation\n=============\n\nAPI documentation for this library can be found on `Read the Docs <https://docs.circuitpython.org/projects/requests/en/latest/>`_.\n\nFor information on building library documentation, please check out `this guide <https://learn.adafruit.com/creating-and-sharing-a-circuitpython-library/sharing-our-docs-on-readthedocs#sphinx-5-1>`_.\n\nContributing\n============\n\nContributions are welcome! Please read our `Code of Conduct\n<https://github.com/adafruit/Adafruit_CircuitPython_Requests/blob/main/CODE_OF_CONDUCT.md>`_\nbefore contributing to help this project stay welcoming.\n",
+        "description_content_type": "text/x-rst",
+        "keywords": [
+          "adafruit",
+          "blinka",
+          "circuitpython",
+          "micropython",
+          "requests",
+          "requests",
+          "",
+          "networking"
+        ],
+        "author_email": "Adafruit Industries <circuitpython@adafruit.com>",
+        "license_expression": "MIT",
+        "license_file": [
+          "LICENSE"
+        ],
+        "classifier": [
+          "Intended Audience :: Developers",
+          "Topic :: Software Development :: Libraries",
+          "Topic :: Software Development :: Embedded Systems",
+          "Topic :: System :: Hardware",
+          "Programming Language :: Python :: 3"
+        ],
+        "requires_dist": [
+          "Adafruit-Blinka",
+          "Adafruit-Circuitpython-ConnectionManager",
+          "requests; extra == \"optional\""
+        ],
+        "project_url": [
+          "Homepage, https://github.com/adafruit/Adafruit_CircuitPython_Requests"
+        ],
+        "provides_extra": [
+          "optional"
+        ]
+      },
+      "metadata_location": "/home/pi/ambientsense-lilac15/.venv/lib/python3.13/site-packages/adafruit_circuitpython_requests-4.1.19.dist-info",
+      "installer": "pip",
+      "requested": false
+    },
+    {
+      "metadata": {
+        "metadata_version": "2.4",
+        "name": "Adafruit-Blinka",
+        "version": "10.6.1",
+        "dynamic": [
+          "author",
+          "author-email",
+          "classifier",
+          "description",
+          "description-content-type",
+          "home-page",
+          "license",
+          "license-file",
+          "requires-dist",
+          "requires-python",
+          "summary"
+        ],
+        "summary": "CircuitPython APIs for non-CircuitPython versions of Python such as CPython on Linux and MicroPython.",
+        "description": "\nIntroduction\n============\n\n.. image:: https://readthedocs.org/projects/adafruit-micropython-blinka/badge/?version=latest\n    :target: https://circuitpython.readthedocs.io/projects/blinka/en/latest/\n    :alt: Documentation Status\n\n.. image:: https://img.shields.io/discord/327254708534116352.svg\n    :target: https://adafru.it/discord\n    :alt: Discord\n\n.. image:: https://github.com/adafruit/Adafruit_Blinka/actions/workflows/build.yml/badge.svg\n    :target: https://github.com/adafruit/Adafruit_Blinka/actions/workflows/build.yml\n    :alt: Build Status\n\n.. image:: https://img.shields.io/badge/code%20style-black-000000.svg\n    :target: https://github.com/psf/black\n    :alt: Code Style: Black\n\nThis repository contains a selection of packages emulating the CircuitPython API\nfor devices or hosts running CPython or MicroPython. Working code exists to emulate these CircuitPython packages:\n\n* **analogio** - analog input/output pins, using pin identities from board+microcontroller packages\n* **bitbangio** - software-driven interfaces for I2C, SPI\n* **board** - breakout-specific pin identities\n* **busio** - hardware-driven interfaces for I2C, SPI, UART\n* **digitalio** - digital input/output pins, using pin identities from board+microcontroller packages\n* **keypad** - support for scanning keys and key matrices\n* **microcontroller** - chip-specific pin identities\n* **micropython** - MicroPython-specific module\n* **neopixel_write** - low-level interface to NeoPixels\n* **pulseio** - contains classes that provide access to basic pulse IO (PWM)\n* **pwmio** - contains classes that provide access to basic pulse IO (PWM)\n* **rainbowio** - provides the colorwheel() function\n* **usb_hid** - act as a hid-device using usb_gadget kernel driver\n\nFor details, see the `Blinka API reference\n<https://circuitpython.readthedocs.io/projects/blinka/en/latest/index.html>`_.\n\nDependencies\n=============\n\nThe emulation described above is intended to provide a\nCircuitPython-like API for devices which are running CPython or\nMicropython. Since corresponding packages should be built-in to any\nstandard CircuitPython image, they have no value on a device already\nrunning CircuitPython and would likely conflict in unhappy ways.\n\nThe test suites in the test/src folder under **testing.universal** are by design\nintended to run on *either* CircuitPython *or* CPython/Micropython+compatibility layer to prove conformance.\n\nBlinka installs a platform-independent base package. On CPython, importing\n``board`` checks required dependencies for the detected Raspberry Pi, Jetson,\nor AM33XX platform. In an interactive terminal, Blinka offers to install missing\nor incompatible required packages with the running Python interpreter. Other\nboards retain their existing backend selection and manual dependency setup.\n\nNon-interactive programs never prompt or run pip. A missing required backend\nreports installation guidance when imported; a known incompatible version\nreports an actionable error rather than silently continuing. After\ninstallation, Blinka rechecks imports and versions and reports restart guidance\nif an upgraded module was already loaded or if the required backend is still\nunavailable (for example, after the first user-site installation).\n\nOptional Raspberry Pi PWM and NeoPixel backends are not checked or installed\nwhen importing ``board``. Creating a ``PWMOut`` or importing ``neopixel_write``\nchecks its optional backend and shows manual setup guidance if it is missing\nor incompatible. Restart Python after installing or updating a backend\nmanually.\n\nUse a virtual environment where practical. The runtime installer does not use\nsudo, bypass externally managed environment protections, install OS packages,\nor change GPIO permissions. Native packages may still need a compiler and Python\ndevelopment headers provided by the operating system.\n\nInstalling from PyPI\n=====================\n\nOn supported GNU/Linux systems like the Raspberry Pi, install\n`from PyPI <https://pypi.org/project/Adafruit-Blinka/>`_ in a virtual environment:\n\n.. code-block:: shell\n\n    mkdir project-name && cd project-name\n    python3 -m venv .env\n    source .env/bin/activate\n    pip3 install Adafruit-Blinka\n\nFor MCP2222 setup and backend details, see the `implementation notes\n<https://docs.circuitpython.org/projects/blinka/en/latest/implementation_notes.html>`_.\n\nEnvironments created with uv\n----------------------------\n\nBy default, ``uv venv`` does not install pip into the environment. Blinka's\nautomatic installer requires pip; it does not install pip or run uv for you.\nIf pip has no runnable entry point, a confirmed installation reports manual\nrecovery guidance without launching an installer.\n\nUse uv to install the required backends into the same environment. For Raspberry\nPi GPIO, for example:\n\n.. code-block:: shell\n\n    uv venv .env\n    uv pip install --python .env/bin/python Adafruit-Blinka 'gpiod>=2.2.2,<3'\n\nAdd the PWM or NeoPixel backend if needed, and run your program with\n``.env/bin/python``. Manual recovery commands use the running interpreter's path\nso an unrelated active environment is not selected. After installing dependencies\nwhile Python is running, restart it before trying again. See uv's\n`Python environment documentation\n<https://docs.astral.sh/uv/pip/environments/#using-arbitrary-python-environments>`_.\nFor pip-backed interactive installation, create the environment with\n``uv venv --seed .env`` instead.\n\nServices and managed environments\n---------------------------------\n\nInstall the backends your program needs before starting a service, cron job, or\nother non-interactive program. For Raspberry Pi digital GPIO, for example:\n\n.. code-block:: shell\n\n    .env/bin/python -m pip install Adafruit-Blinka 'gpiod>=2.2.2,<3'\n\nIf the program also uses PWM, install its backend during setup:\n\n.. code-block:: shell\n\n    .env/bin/python -m pip install 'Adafruit-Blinka-Raspberry-Pi-PWM>=1.0.2'\n\nRun the service with that same environment's Python. A virtual environment using\n``--system-site-packages`` can see OS packages, but those packages must still\nmeet the required versions. Blinka does not bypass externally managed system\nPython protections.\n\nFor Raspberry Pi GPIO, Blinka also accepts Debian-style ``python3-libgpiod``\nbindings labelled ``2.2.0`` when they come from maintained libgpiod source\n``>=2.2.1,<3`` and report a native API version in that range. Trixie's package\nuses this older Python label despite containing later fixes. In a virtual\nenvironment created with ``--system-site-packages``, Blinka checks that the\nselected binding and metadata paths belong to the installed system package.\nSecurity-update revisions are not pinned, and importing ``gpiod`` before\n``board`` works normally. Package-manager queries are cached per process.\n\nThis trusts the system administrator and package database; it is not a file\nintegrity monitor. Restart Python after package upgrades rather than reloading\nnative modules. Ordinary PyPI installs retain the conservative\n``gpiod>=2.2.2,<3`` baseline: old PyPI ``2.2.0`` has a native use-after-free\nduring line requests, which a check for available API functions cannot detect.\nSee the `upstream fix\n<https://github.com/brgl/libgpiod/commit/c497e29ca1f88963c525351e60af23ed896a2b8c>`_.\n\nFor an application that manages its own dependencies, set\n``BLINKA_SKIP_DEPENDENCY_CHECK=1`` before importing ``board`` to disable its\nautomatic dependency checks and installation prompts:\n\n.. code-block:: shell\n\n    BLINKA_SKIP_DEPENDENCY_CHECK=1 .env/bin/python program.py\n\nThis does not install packages or make unsupported backends supported. Missing\nbackend imports and PWM/NeoPixel feature checks still report errors.\n\nApplication settings\n====================\n\nOn CPython, Blinka can read ``settings.toml`` from your application's working\ndirectory. Put application settings at the top level of the file.\n\n.. code-block:: toml\n\n    APP_BRIGHTNESS = 0.5\n\n.. code-block:: python\n\n    from adafruit_blinka import get_setting\n\n    brightness = float(get_setting(\"APP_BRIGHTNESS\"))\n\nA missing setting raises ``KeyError``.\n\n* Values from the file keep their TOML types. An environment variable with the\n  same name takes precedence and returns a string. Calling\n  ``load_settings_toml()`` exports scalar values as strings, so a later lookup\n  for the same key can return a different type. Convert settings to the\n  expected type before using them. For example, Python treats the string\n  ``\"False\"`` as true in a Boolean test.\n* Blinka caches the file from the working directory of the first lookup that\n  needs it. A missing file is cached as an empty dictionary, even if a file is\n  created later. A successful call to ``load_settings_toml()`` rereads the\n  file from the current working directory and refreshes the cache. Existing\n  environment variables still take precedence.\n* Tables and lists returned by ``get_setting()`` are shared across modules.\n  Treat them as read-only or copy them before making changes.\n  ``load_settings_toml()`` accepts only scalar values for environment export\n  and raises ``ValueError`` for tables and lists.\n\nInstalling on MicroPython\n=========================\n\nThe root ``package.json`` installs Blinka's existing MicroPython subset directly\nfrom GitHub with `mip <https://docs.micropython.org/en/latest/reference/packages.html>`_.\nFrom a computer with the board connected, run:\n\n.. code-block:: shell\n\n    mpremote mip install github:adafruit/Adafruit_Blinka\n\nOn firmware that includes ``mip`` and has a working network connection, you can\ninstead install from the MicroPython REPL:\n\n.. code-block:: python\n\n    import mip\n    mip.install(\"github:adafruit/Adafruit_Blinka\")\n\nRestart the board after installing. To select a release or branch, append\n``@TAG_OR_BRANCH`` to the ``mpremote`` URL, or pass ``version=\"TAG_OR_BRANCH\"``\nto ``mip.install``. Choose a ref containing ``package.json``; older releases do\nnot have this manifest. Installation needs network access to GitHub on the\ncomputer (``mpremote``) or board (``mip``). This is not a PyPI install or a\nshort-name package in the default MicroPython package index.\n\nThe manifest includes ``board``, ``microcontroller``, ``digitalio``, ``busio``,\n``bitbangio``, and ``rainbowio``, plus the existing Pico-family, Pyboard, and\nESP8266 board routes. It installs only the required PlatformDetect source files,\npinned to release 3.89.1, and their licenses. Linux drivers, native binaries,\npip dependencies, and the CPython ``micropython`` shim are not installed.\nThe installed file contents total about 190 KiB, plus filesystem overhead.\nWhen updating PlatformDetect, update all its manifest URLs together to the new\nrelease's commit; absolute pinned URLs keep Blinka branch/tag installs from\naccidentally selecting the same ref in another repository.\n\nThis packages existing backends, not new hardware or API support. Not every\nCircuitPython module is implemented on MicroPython, and existing backend/firmware\nlimitations still apply. In particular, the legacy ESP8266 backend's ``TOUT``\npin initialization is incompatible with current MicroPython firmware. Source\ncompilation also requires RAM in addition to filesystem space; small boards\nsuch as ESP8266 may not have enough. Install CircuitPython libraries needed by\nyour application separately, and verify compatibility on your board. Do not\ninstall Blinka on CircuitPython itself.\n\nRaspberry Pi GPIO and PWM\n=========================\n\nRaspberry Pi digital GPIO uses the official ``gpiod`` bindings. ``pwmio.PWMOut``\nuses `Adafruit Blinka Raspberry Pi PWM\n<https://github.com/adafruit/Adafruit_Blinka_Raspberry_Pi_PWM>`_ on Pi 5 and earlier\nmodels. Configured BCM/RP1 hardware PWM is preferred on verified pin routes;\nother pins use native software PWM. This does not use PIO or change boot overlays.\nRuntime checks select ``gpiod>=2.2.2,<3`` and\n``Adafruit-Blinka-Raspberry-Pi-PWM>=1.0.2`` only for Raspberry Pi boards, rather\nthan installing them on every Linux ARM host. These Pi backends require Linux\n5.10 or newer. NeoPixel support retains its separate dependencies.\n\nSoftware PWM accepts 1--10000 Hz, with Linux scheduling affecting timing and\njitter. Configured hardware limits depend on its controller and driver, and\nupdates are not guaranteed glitch-free. Hardware channels require separate\nkernel/overlay configuration and sysfs permissions. See the package's\n`usage guide <https://github.com/adafruit/Adafruit_Blinka_Raspberry_Pi_PWM/blob/main/docs/usage.rst>`_\nfor setup and cleanup limitations; verify the waveform before connecting an\nactuator. NeoPixel support continues to use its existing separate backends.\n\nUsage Example\n=============\n\nThe pin names may vary by board, so you may need to change the pin names in the code. This\nexample runs on the Raspberry Pi boards to blink an LED connected to GPIO 18 (Pin 12):\n\n.. code-block:: python\n\n    import time\n    import board\n    import digitalio\n\n    PIN = board.D18\n\n    print(\"hello blinky!\")\n\n    led = digitalio.DigitalInOut(PIN)\n    led.direction = digitalio.Direction.OUTPUT\n\n    while True:\n        led.value = True\n        time.sleep(0.5)\n        led.value = False\n        time.sleep(0.5)\n\nContributing\n============\n\nContributions are welcome! Please read our `Code of Conduct\n<https://github.com/adafruit/Adafruit_Blinka/blob/master/CODE_OF_CONDUCT.md>`_\nbefore contributing to help this project stay welcoming.\n\nBuilding locally\n================\n\nSphinx documentation\n-----------------------\n\nSphinx is used to build the documentation based on rST files and comments in the code. First,\ninstall dependencies (feel free to reuse the virtual environment from above):\n\n.. code-block:: shell\n\n    python3 -m venv .env\n    source .env/bin/activate\n    pip install Sphinx sphinx-rtd-theme Adafruit-PlatformDetect\n\nNow, once you have the virtual environment activated:\n\n.. code-block:: shell\n\n    cd docs\n    sphinx-build -E -W -b html . _build/html\n\nThis will output the documentation to ``docs/_build/html``. Open the index.html in your browser to\nview them. It will also (due to -W) error out on any warning like Travis will. This is a good way to\nlocally verify it will pass.\n",
+        "description_content_type": "text/x-rst",
+        "home_page": "https://github.com/adafruit/Adafruit_Blinka",
+        "author": "Adafruit Industries",
+        "author_email": "circuitpython@adafruit.com",
+        "license": "MIT",
+        "license_file": [
+          "LICENSE"
+        ],
+        "classifier": [
+          "License :: OSI Approved :: MIT License",
+          "Programming Language :: Python",
+          "Programming Language :: Python :: 3",
+          "Programming Language :: Python :: 3.9",
+          "Programming Language :: Python :: Implementation :: MicroPython"
+        ],
+        "requires_dist": [
+          "Adafruit-PlatformDetect>=3.92.0",
+          "Adafruit-PureIO>=1.1.7",
+          "binho-host-adapter>=0.1.6",
+          "pyftdi>=0.40.0",
+          "packaging>=20.0",
+          "adafruit-circuitpython-typing",
+          "sysv_ipc>=1.1.0; sys_platform == \"linux\" and platform_machine != \"mips\"",
+          "tomli>=1.1.0; python_version < \"3.11\""
+        ],
+        "requires_python": ">=3.9.0"
+      },
+      "metadata_location": "/home/pi/ambientsense-lilac15/.venv/lib/python3.13/site-packages/adafruit_blinka-10.6.1.dist-info",
+      "installer": "pip",
+      "requested": false
+    },
+    {
+      "metadata": {
+        "metadata_version": "2.4",
+        "name": "adafruit-circuitpython-ssd1306",
+        "version": "2.12.24",
+        "dynamic": [
+          "license-file"
+        ],
+        "summary": "CircuitPython library for SSD1306 OLED displays.",
+        "description": "Introduction\n============\n\n.. image:: https://readthedocs.org/projects/adafruit-circuitpython-ssd1306/badge/?version=latest\n    :target: https://docs.circuitpython.org/projects/ssd1306/en/latest/\n    :alt: Documentation Status\n\n.. image:: https://raw.githubusercontent.com/adafruit/Adafruit_CircuitPython_Bundle/main/badges/adafruit_discord.svg\n    :target: https://adafru.it/discord\n    :alt: Discord\n\n.. image:: https://github.com/adafruit/Adafruit_CircuitPython_SSD1306/workflows/Build%20CI/badge.svg\n    :target: https://github.com/adafruit/Adafruit_CircuitPython_SSD1306/actions/\n    :alt: Build Status\n\n.. image:: https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json\n    :target: https://github.com/astral-sh/ruff\n    :alt: Code Style: Ruff\n\nAdafruit CircuitPython driver for SSD1306 or SSD1305 OLED displays. Note that SSD1305 displays are back compatible so they can be used in-place of SSD1306 with the same code and commands.\n\nThis driver implements the `adafruit_framebuf interface <https://docs.circuitpython.org/projects/framebuf/en/latest/>`__. It is **not** the `displayio` driver for the SSD1306. See the `Adafruit CircuitPython DisplayIO SSD1306 <https://github.com/adafruit/Adafruit_CircuitPython_DisplayIO_SSD1306/>`_ driver for `displayio` support.\n\n\nDependencies\n=============\nThis driver depends on:\n\n* `Adafruit CircuitPython <https://github.com/adafruit/circuitpython>`_\n* `Bus Device <https://github.com/adafruit/Adafruit_CircuitPython_BusDevice>`_\n* `Adafruit framebuf <https://github.com/adafruit/Adafruit_CircuitPython_framebuf>`_\n\nPlease ensure all dependencies are available on the CircuitPython filesystem.\nThis is easily achieved by downloading\n`the Adafruit library and driver bundle <https://github.com/adafruit/Adafruit_CircuitPython_Bundle>`_.\n\nInstalling from PyPI\n====================\n\nOn supported GNU/Linux systems like the Raspberry Pi, you can install the driver locally `from\nPyPI <https://pypi.org/project/adafruit-circuitpython-ssd1306/>`_. To install for current user:\n\n.. code-block:: shell\n\n    pip3 install adafruit-circuitpython-ssd1306\n\nTo install system-wide (this may be required in some cases):\n\n.. code-block:: shell\n\n    sudo pip3 install adafruit-circuitpython-ssd1306\n\nTo install in a virtual environment in your current project:\n\n.. code-block:: shell\n\n    mkdir project-name && cd project-name\n    python3 -m venv .venv\n    source .venv/bin/activate\n    pip3 install adafruit-circuitpython-ssd1306\n\nUsage Example\n=============\n\n.. code-block:: python3\n\n  # Basic example of clearing and drawing pixels on a SSD1306 OLED display.\n  # This example and library is meant to work with Adafruit CircuitPython API.\n  # Author: Tony DiCola\n  # License: Public Domain\n\n  # Import all board pins.\n  from board import SCL, SDA\n  import busio\n\n  # Import the SSD1306 module.\n  import adafruit_ssd1306\n\n\n  # Create the I2C interface.\n  i2c = busio.I2C(SCL, SDA)\n\n  # Create the SSD1306 OLED class.\n  # The first two parameters are the pixel width and pixel height.  Change these\n  # to the right size for your display!\n  display = adafruit_ssd1306.SSD1306_I2C(128, 32, i2c)\n  # Alternatively you can change the I2C address of the device with an addr parameter:\n  #display = adafruit_ssd1306.SSD1306_I2C(128, 32, i2c, addr=0x31)\n\n  # Clear the display.  Always call show after changing pixels to make the display\n  # update visible!\n  display.fill(0)\n\n  display.show()\n\n  # Set a pixel in the origin 0,0 position.\n  display.pixel(0, 0, 1)\n  # Set a pixel in the middle 64, 16 position.\n  display.pixel(64, 16, 1)\n  # Set a pixel in the opposite 127, 31 position.\n  display.pixel(127, 31, 1)\n  display.show()\n\nMore examples and details can be found in the `adafruit_framebuf docs <https://docs.circuitpython.org/projects/framebuf/en/latest>`__.\n\n\nDocumentation\n=============\n\nAPI documentation for this library can be found on `Read the Docs <https://docs.circuitpython.org/projects/ssd1306/en/latest/>`_.\n\nFor information on building library documentation, please check out `this guide <https://learn.adafruit.com/creating-and-sharing-a-circuitpython-library/sharing-our-docs-on-readthedocs#sphinx-5-1>`_.\n\nContributing\n============\n\nContributions are welcome! Please read our `Code of Conduct\n<https://github.com/adafruit/adafruit_CircuitPython_SSD1306/blob/main/CODE_OF_CONDUCT.md>`_\nbefore contributing to help this project stay welcoming.\n",
+        "description_content_type": "text/x-rst",
+        "keywords": [
+          "adafruit",
+          "ssd1306",
+          "oled",
+          "displays",
+          "hardware",
+          "micropython",
+          "circuitpython"
+        ],
+        "author_email": "Adafruit Industries <circuitpython@adafruit.com>",
+        "license_expression": "MIT",
+        "license_file": [
+          "LICENSE"
+        ],
+        "classifier": [
+          "Intended Audience :: Developers",
+          "Topic :: Software Development :: Libraries",
+          "Topic :: Software Development :: Embedded Systems",
+          "Topic :: System :: Hardware",
+          "Programming Language :: Python :: 3"
+        ],
+        "requires_dist": [
+          "Adafruit-Blinka",
+          "adafruit-circuitpython-busdevice",
+          "adafruit-circuitpython-framebuf"
+        ],
+        "project_url": [
+          "Homepage, https://github.com/adafruit/Adafruit_CircuitPython_SSD1306"
+        ],
+        "provides_extra": [
+          "optional"
+        ]
+      },
+      "metadata_location": "/home/pi/ambientsense-lilac15/.venv/lib/python3.13/site-packages/adafruit_circuitpython_ssd1306-2.12.24.dist-info",
+      "installer": "pip",
+      "requested": true
+    },
+    {
+      "metadata": {
+        "metadata_version": "2.4",
+        "name": "Adafruit-PlatformDetect",
+        "version": "3.92.0",
+        "dynamic": [
+          "license-file"
+        ],
+        "summary": "Platform detection for use by libraries like Adafruit-Blinka.",
+        "description": "Introduction\n============\n\n.. image:: https://readthedocs.org/projects/adafruit-platformdetect/badge/?version=latest\n    :target: https://circuitpython.readthedocs.io/projects/platformdetect/en/latest/\n    :alt: Documentation Status\n\n.. image:: https://img.shields.io/discord/327254708534116352.svg\n    :target: https://adafru.it/discord\n    :alt: Discord\n\n.. image:: https://github.com/adafruit/Adafruit_Python_PlatformDetect/workflows/Build%20CI/badge.svg\n    :target: https://github.com/adafruit/Adafruit_Python_PlatformDetect/actions\n    :alt: Build Status\n\n.. image:: https://img.shields.io/badge/code%20style-black-000000.svg\n    :target: https://github.com/psf/black\n    :alt: Code Style: Black\n\nThis library provides best-guess platform detection for a range of single-board\ncomputers and (potentially) other platforms.  It was written primarily for use\nin `Adafruit_Blinka <https://github.com/adafruit/Adafruit_Blinka>`_, but may be\nuseful in other contexts.\n\nPlatform detection is divided into \"chip\" and \"board\" detection, with the latter\ngenerally dependent on the former.  Platform info is gathered from:\n\n  - Python's `sys.platform`\n\n  - Various files on Linux systems:\n\n    - /proc/cpuinfo (for processor info, Raspberry Pi hardware revisions, etc.)\n\n    - /proc/device-tree/compatible (for 96Boards info)\n\n  - Beaglebone EEPROM board IDs\n\n  - Distribution-specific files such as /etc/armbian-release.\n\nDependencies\n=============\nThis driver depends on:\n\n* Python 3.7 or higher\n\nInstalling from PyPI\n=====================\n\nOn supported GNU/Linux systems like the Raspberry Pi, you can install the driver locally `from\nPyPI <https://pypi.org/project/Adafruit-PlatformDetect/>`_. To install for current user:\n\n.. code-block:: shell\n\n  pip3 install Adafruit-PlatformDetect\n\nTo install system-wide (this may be required in some cases):\n\n.. code-block:: shell\n\n  sudo pip3 install Adafruit-PlatformDetect\n\nTo install in a virtual environment in your current project:\n\n.. code-block:: shell\n\n  mkdir project-name && cd project-name\n  python3 -m venv .env\n  source .env/bin/activate\n  pip3 install Adafruit-PlatformDetect\n\nUsage Example\n=============\n\n.. code-block:: python\n\n  from adafruit_platformdetect import Detector\n  detector = Detector()\n  print(\"Chip id: \", detector.chip.id)\n  print(\"Board id: \", detector.board.id)\n\n  # Check for specific board models:\n  print(\"Pi 3B+? \", detector.board.RASPBERRY_PI_3B_PLUS)\n  print(\"BBB? \", detector.board.BEAGLEBONE_BLACK)\n  print(\"Orange Pi PC? \", detector.board.ORANGE_PI_PC)\n  print(\"generic Linux PC? \", detector.board.GENERIC_LINUX_PC)\n\nCustom boards and System-on-Module carriers\n===========================================\n\nOn Linux, an administrator can select a board definition by creating\n``/etc/blinka-board``. This works independently of the module's vendor or\ngeneration, including Raspberry Pi Compute Modules, compatible third-party\nmodules, and other System-on-Module (SoM) designs. The file must contain one public\nconstant name from ``adafruit_platformdetect.constants.boards``, with optional\nsurrounding whitespace. For example, a CM4/CM4S carrier that matches the Pi 4B\npin mapping can use:\n\n.. code-block:: text\n\n  RASPBERRY_PI_4B\n\nThis is a system-wide board override, like a persistent ``BLINKA_FORCEBOARD``:\nchoose only a definition compatible with the actual module and carrier. Sharing\na connector layout does not make different chips' GPIO mappings interchangeable.\nThe override does not validate electrical compatibility, change chip detection,\nconfigure peripherals, or load device-tree overlays. ``BLINKA_FORCEBOARD`` takes\nprecedence during initial detection and can select a different board for an\nindividual process, including when using a USB adapter. Non-Linux platforms do\nnot consult this file.\n\nIf the file is missing, unreadable, empty, or does not name a known public board\nconstant, normal board detection is retained. Detection is cached on each\n``Detector`` instance; restart the application after changing the file.\n\nThis mechanism does not add support for new carrier boards by itself. A carrier\nwith a new pin mapping still needs a board constant and appropriate family\nmemberships in PlatformDetect, plus a board definition and routing in Blinka.\nCarrier-specific Blinka routing must precede matching generic board-family\nentries. Do not put a Python module path or an unregistered carrier name in the\nfile.\n\nContributing\n============\n\nContributions are welcome! Please read our `Code of Conduct\n<https://github.com/adafruit/Adafruit_Python_PlatformDetect/blob/master/CODE_OF_CONDUCT.md>`_\nbefore contributing to help this project stay welcoming.\n\nDocumentation\n=============\n\nFor information on building library documentation, please check out `this guide <https://learn.adafruit.com/creating-and-sharing-a-circuitpython-library/sharing-our-docs-on-readthedocs#sphinx-5-1>`_.\n",
+        "description_content_type": "text/x-rst",
+        "author_email": "Adafruit Industries <circuitpython@adafruit.com>",
+        "license": "MIT",
+        "license_file": [
+          "LICENSE"
+        ],
+        "classifier": [
+          "Development Status :: 5 - Production/Stable",
+          "Intended Audience :: Developers",
+          "Topic :: Software Development :: Libraries",
+          "Topic :: System :: Hardware",
+          "License :: OSI Approved :: MIT License",
+          "Programming Language :: Python :: 3",
+          "Programming Language :: Python :: 3.7"
+        ],
+        "project_url": [
+          "Homepage, https://github.com/adafruit/Adafruit_Python_PlatformDetect"
+        ]
+      },
+      "metadata_location": "/home/pi/ambientsense-lilac15/.venv/lib/python3.13/site-packages/adafruit_platformdetect-3.92.0.dist-info",
+      "installer": "pip",
+      "requested": false
+    },
+    {
+      "metadata": {
+        "metadata_version": "2.4",
+        "name": "pip",
+        "version": "25.1.1",
+        "dynamic": [
+          "license-file"
+        ],
+        "summary": "The PyPA recommended tool for installing Python packages.",
+        "description": "pip - The Python Package Installer\n==================================\n\n.. |pypi-version| image:: https://img.shields.io/pypi/v/pip.svg\n   :target: https://pypi.org/project/pip/\n   :alt: PyPI\n\n.. |python-versions| image:: https://img.shields.io/pypi/pyversions/pip\n   :target: https://pypi.org/project/pip\n   :alt: PyPI - Python Version\n\n.. |docs-badge| image:: https://readthedocs.org/projects/pip/badge/?version=latest\n   :target: https://pip.pypa.io/en/latest\n   :alt: Documentation\n\n|pypi-version| |python-versions| |docs-badge|\n\npip is the `package installer`_ for Python. You can use pip to install packages from the `Python Package Index`_ and other indexes.\n\nPlease take a look at our documentation for how to install and use pip:\n\n* `Installation`_\n* `Usage`_\n\nWe release updates regularly, with a new version every 3 months. Find more details in our documentation:\n\n* `Release notes`_\n* `Release process`_\n\nIf you find bugs, need help, or want to talk to the developers, please use our mailing lists or chat rooms:\n\n* `Issue tracking`_\n* `Discourse channel`_\n* `User IRC`_\n\nIf you want to get involved head over to GitHub to get the source code, look at our development documentation and feel free to jump on the developer mailing lists and chat rooms:\n\n* `GitHub page`_\n* `Development documentation`_\n* `Development IRC`_\n\nCode of Conduct\n---------------\n\nEveryone interacting in the pip project's codebases, issue trackers, chat\nrooms, and mailing lists is expected to follow the `PSF Code of Conduct`_.\n\n.. _package installer: https://packaging.python.org/guides/tool-recommendations/\n.. _Python Package Index: https://pypi.org\n.. _Installation: https://pip.pypa.io/en/stable/installation/\n.. _Usage: https://pip.pypa.io/en/stable/\n.. _Release notes: https://pip.pypa.io/en/stable/news.html\n.. _Release process: https://pip.pypa.io/en/latest/development/release-process/\n.. _GitHub page: https://github.com/pypa/pip\n.. _Development documentation: https://pip.pypa.io/en/latest/development\n.. _Issue tracking: https://github.com/pypa/pip/issues\n.. _Discourse channel: https://discuss.python.org/c/packaging\n.. _User IRC: https://kiwiirc.com/nextclient/#ircs://irc.libera.chat:+6697/pypa\n.. _Development IRC: https://kiwiirc.com/nextclient/#ircs://irc.libera.chat:+6697/pypa-dev\n.. _PSF Code of Conduct: https://github.com/pypa/.github/blob/main/CODE_OF_CONDUCT.md\n",
+        "description_content_type": "text/x-rst",
+        "author_email": "The pip developers <distutils-sig@python.org>",
+        "license": "MIT",
+        "license_file": [
+          "LICENSE.txt",
+          "AUTHORS.txt"
+        ],
+        "classifier": [
+          "Development Status :: 5 - Production/Stable",
+          "Intended Audience :: Developers",
+          "License :: OSI Approved :: MIT License",
+          "Topic :: Software Development :: Build Tools",
+          "Programming Language :: Python",
+          "Programming Language :: Python :: 3",
+          "Programming Language :: Python :: 3 :: Only",
+          "Programming Language :: Python :: 3.9",
+          "Programming Language :: Python :: 3.10",
+          "Programming Language :: Python :: 3.11",
+          "Programming Language :: Python :: 3.12",
+          "Programming Language :: Python :: 3.13",
+          "Programming Language :: Python :: Implementation :: CPython",
+          "Programming Language :: Python :: Implementation :: PyPy"
+        ],
+        "requires_python": ">=3.9",
+        "project_url": [
+          "Homepage, https://pip.pypa.io/",
+          "Documentation, https://pip.pypa.io",
+          "Source, https://github.com/pypa/pip",
+          "Changelog, https://pip.pypa.io/en/stable/news/"
+        ]
+      },
+      "metadata_location": "/home/pi/ambientsense-lilac15/.venv/lib/python3.13/site-packages/pip-25.1.1.dist-info",
+      "installer": "pip",
+      "requested": true
+    },
+    {
+      "metadata": {
+        "metadata_version": "2.5",
+        "name": "packaging",
+        "version": "26.4",
+        "summary": "Core utilities for Python packages",
+        "description": "packaging\n=========\n\n.. start-intro\n\nReusable core utilities for various Python Packaging\n`interoperability specifications <https://packaging.python.org/specifications/>`_.\n\nThis library provides utilities that implement the interoperability\nspecifications which have clearly one correct behaviour (eg: :pep:`440`)\nor benefit greatly from having a single shared implementation (eg: :pep:`425`).\n\n.. end-intro\n\nThe ``packaging`` project includes the following: version handling, specifiers,\nmarkers, requirements, tags, metadata, lockfiles, utilities.\n\nDocumentation\n-------------\n\nThe `documentation`_ provides information and the API for the following:\n\n- Version Handling\n- Specifiers\n- Markers\n- Licenses\n- Requirements\n- Metadata\n- Tags\n- Lockfiles (pylock)\n- Direct URL helpers\n- Dependency groups\n- Errors\n- Utilities\n\nInstallation\n------------\n\nUse ``pip`` to install these utilities::\n\n    pip install packaging\n\nThe ``packaging`` library uses calendar-based versioning (``YY.N``).\n\nDiscussion\n----------\n\nIf you run into bugs, you can file them in our `issue tracker`_.\n\nYou can also ask questions or get involved in the `Packaging category`_ on\ndiscuss.python.org.\n\n.. _`documentation`: https://packaging.pypa.io/\n.. _`issue tracker`: https://github.com/pypa/packaging/issues\n.. _`Packaging category`: https://discuss.python.org/c/packaging/14\n\n\nCode of Conduct\n---------------\n\nEveryone interacting in the packaging project's codebases, issue trackers, chat\nrooms, and mailing lists is expected to follow the `PSF Code of Conduct`_.\n\n.. _PSF Code of Conduct: https://github.com/pypa/.github/blob/main/CODE_OF_CONDUCT.md\n\nContributing\n------------\n\nThe ``CONTRIBUTING.rst`` file outlines how to contribute to this project as\nwell as how to report a potential security issue. The documentation for this\nproject also covers information about `project development`_ and `security`_.\n\n.. _`project development`: https://packaging.pypa.io/en/latest/development/\n.. _`security`: https://packaging.pypa.io/en/latest/security/\n\nProject History\n---------------\n\nPlease review the ``CHANGELOG.rst`` file or the `Changelog documentation`_ for\nrecent changes and project history.\n\n.. _`Changelog documentation`: https://packaging.pypa.io/en/latest/changelog/\n\n",
+        "description_content_type": "text/x-rst",
+        "author_email": "Donald Stufft <donald@stufft.io>",
+        "license_expression": "Apache-2.0 OR BSD-2-Clause",
+        "license_file": [
+          "LICENSE",
+          "LICENSE.APACHE",
+          "LICENSE.BSD"
+        ],
+        "classifier": [
+          "Development Status :: 5 - Production/Stable",
+          "Intended Audience :: Developers",
+          "Programming Language :: Python",
+          "Programming Language :: Python :: 3",
+          "Programming Language :: Python :: 3 :: Only",
+          "Programming Language :: Python :: 3.10",
+          "Programming Language :: Python :: 3.11",
+          "Programming Language :: Python :: 3.12",
+          "Programming Language :: Python :: 3.13",
+          "Programming Language :: Python :: 3.14",
+          "Programming Language :: Python :: 3.15",
+          "Programming Language :: Python :: Implementation :: CPython",
+          "Programming Language :: Python :: Implementation :: PyPy",
+          "Programming Language :: Python :: Free Threading :: 4 - Resilient",
+          "Typing :: Typed"
+        ],
+        "requires_python": ">=3.10",
+        "project_url": [
+          "Documentation, https://packaging.pypa.io/",
+          "Source, https://github.com/pypa/packaging"
+        ]
+      },
+      "metadata_location": "/home/pi/ambientsense-lilac15/.venv/lib/python3.13/site-packages/packaging-26.4.dist-info",
+      "installer": "pip",
+      "requested": false
+    },
+    {
+      "metadata": {
+        "metadata_version": "2.4",
+        "name": "sysv_ipc",
+        "version": "1.2.0",
+        "dynamic": [
+          "license",
+          "license-file"
+        ],
+        "summary": "SysV IPC primitives (semaphores, shared memory and message queues) for Python",
+        "description": "# SYSV IPC\n\n`sysv_ipc` is a Python module (written in C) that permits creation and manipulation of System V semaphores, shared memory and message queues. Most (all?) Unixes (including OS X) support System V IPC well. Windows plus WSL or Cygwin might work.\n\n**For complete documentation, see [the usage notes](USAGE.md).**\n\n`sysv_ipc` is compatible with all supported versions of Python 3. Older versions of `sysv_ipc` may [still work under Python 2.x](USAGE.md#support-for-older-pythons).\n\nIf you want to build your own copy of `sysv_ipc`, see [the build notes](building.md).\n\n## Installation\n\n`sysv_ipc` is available from PyPI:\n\n\tpip install sysv-ipc\n\nIf you have the source code, you can install `sysv_ipc` with this command:\n\n\tpython -m pip install .\n\n## Tests\n\n`sysv_ipc` has a robust test suite. To run tests --\n\n\tpython -m unittest discover --verbose\n\n## License\n\n`sysv_ipc` is free software (free as in speech and free as in beer) released under a 3-clause BSD license. Complete licensing information is available in [the LICENSE file](LICENSE).\n\n## Support\n\nIf you have comments, questions, or ideas to share, please use the mailing list:\nhttps://groups.io/g/python-sysv-ipc/\n\nIf you think you've found a bug, you can file an issue on GitHub:\nhttps://github.com/osvenskan/sysv_ipc/issues\n\nPlease note that as of this writing (2025), it's been six years since anyone found a bug in the core code, so maybe ask on the mailing list first. 🙂\n\n## Related\n\nYou might also be interested in the similar POSIX IPC module: https://github.com/osvenskan/posix_ipc\n",
+        "description_content_type": "text/markdown",
+        "author_email": "Philip Semanchuk <philip@semanchuk.com>",
+        "license": "BSD-3-Clause",
+        "license_file": [
+          "LICENSE"
+        ],
+        "classifier": [
+          "Development Status :: 5 - Production/Stable",
+          "Intended Audience :: Developers",
+          "Operating System :: MacOS :: MacOS X",
+          "Operating System :: POSIX :: BSD :: FreeBSD",
+          "Operating System :: POSIX :: Linux",
+          "Operating System :: POSIX :: SunOS/Solaris",
+          "Operating System :: POSIX",
+          "Operating System :: Unix",
+          "Programming Language :: Python",
+          "Programming Language :: Python :: 3",
+          "Topic :: Utilities"
+        ],
+        "project_url": [
+          "Homepage, https://github.com/osvenskan/sysv_ipc/"
+        ]
+      },
+      "metadata_location": "/home/pi/ambientsense-lilac15/.venv/lib/python3.13/site-packages/sysv_ipc-1.2.0.dist-info",
+      "installer": "pip",
+      "requested": false
+    },
+    {
+      "metadata": {
+        "metadata_version": "2.4",
+        "name": "pyftdi",
+        "version": "0.57.2",
+        "dynamic": [
+          "author",
+          "author-email",
+          "classifier",
+          "description",
+          "description-content-type",
+          "home-page",
+          "keywords",
+          "license",
+          "license-file",
+          "maintainer",
+          "maintainer-email",
+          "requires-dist",
+          "requires-python",
+          "summary"
+        ],
+        "summary": "FTDI device driver (pure Python)",
+        "description": "PyFtdi\n======\n\n.. cannot use defs.rst here, as PyPi wants a standalone file.\n.. |I2C| replace:: I\\ :sup:`2`\\ C\n\nDocumentation\n-------------\n\nThe latest PyFtdi online documentation is always available from\n`here <https://eblot.github.io/pyftdi>`_.\n\nBeware the online version may be more recent than the PyPI hosted version, as\nintermediate development versions are not published to\n`PyPi <https://pypi.org/project/pyftdi>`_.\n\nPyFtdi documentation can be locally build with Sphinx, see the installation\ninstructions.\n\nSource code\n-----------\n\nPyFtdi releases are available from the Python Package Index from\n`PyPi <https://pypi.org/project/pyftdi>`_.\n\nPyFtdi development code is available from\n`GitHub <https://github.com/eblot/pyftdi>`_.\n\nOverview\n--------\n\nPyFtdi aims at providing a user-space driver for popular FTDI devices,\nimplemented in pure Python language.\n\nSupported FTDI devices include:\n\n* UART and GPIO bridges\n\n  * FT232R (single port, 3Mbps)\n  * FT230X/FT231X/FT234X (single port, 3Mbps)\n\n* UART and multi-serial protocols (SPI, |I2C|, JTAG) bridges\n\n  * FT2232C/D (dual port, clock up to 6 MHz)\n  * FT232H (single port, clock up to 30 MHz)\n  * FT2232H (dual port, clock up to 30 MHz)\n  * FT4232H/HA/HP (quad port, clock up to 30 MHz)\n\nFeatures\n--------\n\nPyFtdi currently supports the following features:\n\n* UART/Serial USB converter, up to 12Mbps (depending on the FTDI device\n  capability)\n* GPIO/Bitbang support, with 8-bit asynchronous, 8-bit synchronous and\n  8-/16-bit MPSSE variants\n* SPI master, with simultanous GPIO support, up to 12 pins per port,\n  with support for non-byte sized transfer\n* |I2C| master, with simultanous GPIO support, up to 14 pins per port\n* Basic JTAG master capabilities\n* EEPROM support (some parameters cannot yet be modified, only retrieved)\n* Experimental CBUS support on selected devices, 4 pins per port\n\nSupported host OSes\n-------------------\n\n* macOS\n* Linux\n* FreeBSD\n* Windows, although not officially supported\n\n",
+        "description_content_type": "text/x-rst",
+        "keywords": [
+          "driver",
+          "ftdi",
+          "usb",
+          "serial",
+          "spi",
+          "i2c",
+          "twi",
+          "rs232",
+          "gpio",
+          "bit-bang"
+        ],
+        "home_page": "http://github.com/eblot/pyftdi",
+        "author": "Emmanuel Blot",
+        "author_email": "emmanuel.blot@free.fr",
+        "maintainer": "Emmanuel Blot",
+        "maintainer_email": "emmanuel.blot@free.fr",
+        "license": "BSD-3-Clause",
+        "license_file": [
+          "pyftdi/doc/license.rst"
+        ],
+        "classifier": [
+          "Development Status :: 4 - Beta",
+          "Environment :: Other Environment",
+          "Natural Language :: English",
+          "Intended Audience :: Developers",
+          "Operating System :: MacOS :: MacOS X",
+          "Operating System :: POSIX",
+          "Programming Language :: Python :: 3.9",
+          "Programming Language :: Python :: 3.10",
+          "Programming Language :: Python :: 3.11",
+          "Programming Language :: Python :: 3.12",
+          "Programming Language :: Python :: 3.13",
+          "Topic :: Software Development :: Libraries :: Python Modules",
+          "Topic :: System :: Hardware :: Hardware Drivers"
+        ],
+        "requires_dist": [
+          "pyusb!=1.2.0,>=1.0.0",
+          "pyserial>=3.0"
+        ],
+        "requires_python": ">=3.9"
+      },
+      "metadata_location": "/home/pi/ambientsense-lilac15/.venv/lib/python3.13/site-packages/pyftdi-0.57.2.dist-info",
+      "installer": "pip",
+      "requested": false
+    },
+    {
+      "metadata": {
+        "metadata_version": "2.4",
+        "name": "Adafruit_PureIO",
+        "version": "1.1.13",
+        "dynamic": [
+          "license-file"
+        ],
+        "summary": "Pure python (i.e. no native extensions) access to Linux IO    including I2C and SPI. Drop in replacement for smbus and spidev modules.",
+        "description": "Introduction\n============\n\n.. image:: https://readthedocs.org/projects/adafruit-pureio/badge/?version=latest\n    :target: https://adafruit-pureio.readthedocs.io/en/latest/\n    :alt: Documentation Status\n\n.. image:: https://img.shields.io/discord/327254708534116352.svg\n    :target: https://adafru.it/discord\n    :alt: Discord\n\n.. image:: https://github.com/adafruit/Adafruit_Python_PureIO/workflows/Build%20CI/badge.svg\n    :target: https://github.com/adafruit/Adafruit_Python_PureIO/actions\n    :alt: Build Status\n\n.. image:: https://img.shields.io/badge/code%20style-black-000000.svg\n    :target: https://github.com/psf/black\n    :alt: Code Style: Black\n\nPure python (i.e. no native extensions) access to Linux IO including I2C and SPI. Drop in replacement for smbus and spidev modules.\n\n\nDependencies\n=============\nThis driver depends on:\n\n* Python 3.5 or higher\n\nInstalling from PyPI\n=====================\n\nOn supported GNU/Linux systems like the Raspberry Pi, you can install the driver locally `from\nPyPI <https://pypi.org/project/Adafruit-PureIO/>`_. To install for current user:\n\n.. code-block:: shell\n\n    pip3 install Adafruit-PureIO\n\nTo install system-wide (this may be required in some cases):\n\n.. code-block:: shell\n\n    sudo pip3 install Adafruit-PureIO\n\nTo install in a virtual environment in your current project:\n\n.. code-block:: shell\n\n    mkdir project-name && cd project-name\n    python3 -m venv .env\n    source .env/bin/activate\n    pip3 install Adafruit-PureIO\n\nContributing\n============\n\nContributions are welcome! Please read our `Code of Conduct\n<https://github.com/adafruit/Adafruit_Python_PureIO/blob/master/CODE_OF_CONDUCT.md>`_\nbefore contributing to help this project stay welcoming.\n\nDocumentation\n=============\n\nFor information on building library documentation, please check out `this guide <https://learn.adafruit.com/creating-and-sharing-a-circuitpython-library/sharing-our-docs-on-readthedocs#sphinx-5-1>`_.\n",
+        "description_content_type": "text/x-rst",
+        "keywords": [
+          "adafruit",
+          "blinka",
+          "micropython",
+          "pureio",
+          "ioctl",
+          "spi",
+          "i2c",
+          "python"
+        ],
+        "author_email": "Adafruit Industries <circuitpython@adafruit.com>",
+        "license": "MIT",
+        "license_file": [
+          "LICENSE"
+        ],
+        "classifier": [
+          "Development Status :: 3 - Alpha",
+          "Intended Audience :: Developers",
+          "Topic :: Software Development :: Libraries",
+          "Topic :: System :: Hardware",
+          "License :: OSI Approved :: MIT License",
+          "Programming Language :: Python",
+          "Programming Language :: Python :: 3",
+          "Programming Language :: Python :: 3.4",
+          "Programming Language :: Python :: 3.5",
+          "Programming Language :: Python :: Implementation :: CPython"
+        ],
+        "requires_python": ">=3.5.0",
+        "project_url": [
+          "Homepage, https://github.com/adafruit/Adafruit_Python_PureIO"
+        ],
+        "provides_extra": [
+          "optional"
+        ]
+      },
+      "metadata_location": "/home/pi/ambientsense-lilac15/.venv/lib/python3.13/site-packages/adafruit_pureio-1.1.13.dist-info",
+      "installer": "pip",
+      "requested": false
+    },
+    {
+      "metadata": {
+        "metadata_version": "2.4",
+        "name": "adafruit-circuitpython-framebuf",
+        "version": "1.6.12",
+        "dynamic": [
+          "license-file"
+        ],
+        "summary": "CircuitPython frambuf module, based on the Python frambuf module.",
+        "description": "Introduction\n============\n\n.. image:: https://readthedocs.org/projects/adafruit-circuitpython-framebuf/badge/?version=latest\n    :target: https://docs.circuitpython.org/projects/framebuf/en/latest/\n    :alt: Documentation Status\n\n.. image:: https://raw.githubusercontent.com/adafruit/Adafruit_CircuitPython_Bundle/main/badges/adafruit_discord.svg\n    :target: https://adafru.it/discord\n    :alt: Discord\n\n.. image:: https://github.com/adafruit/Adafruit_CircuitPython_framebuf/workflows/Build%20CI/badge.svg\n    :target: https://github.com/adafruit/Adafruit_CircuitPython_framebuf/actions/\n    :alt: Build Status\n\n.. image:: https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json\n    :target: https://github.com/astral-sh/ruff\n    :alt: Code Style: Ruff\n\nCircuitPython framebuf module, based on the Python framebuf module.\n\nDependencies\n=============\nThis driver depends on:\n\n* `Adafruit CircuitPython <https://github.com/adafruit/circuitpython>`_\n\nPlease ensure all dependencies are available on the CircuitPython filesystem.\nThis is easily achieved by downloading\n`the Adafruit library and driver bundle <https://github.com/adafruit/Adafruit_CircuitPython_Bundle>`_.\n\nInstalling from PyPI\n--------------------\n\nOn supported GNU/Linux systems like the Raspberry Pi, you can install the driver locally `from\nPyPI <https://pypi.org/project/adafruit-circuitpython-framebuf/>`_. To install for current user:\n\n.. code-block:: shell\n\n    pip3 install adafruit-circuitpython-framebuf\n\nTo install system-wide (this may be required in some cases):\n\n.. code-block:: shell\n\n    sudo pip3 install adafruit-circuitpython-framebuf\n\nTo install in a virtual environment in your current project:\n\n.. code-block:: shell\n\n    mkdir project-name && cd project-name\n    python3 -m venv .venv\n    source .venv/bin/activate\n    pip3 install adafruit-circuitpython-framebuf\n\nUsage Example\n=============\n\nSee example in /examples/framebuf_simpletest.py\n\nDocumentation\n=============\n\nAPI documentation for this library can be found on `Read the Docs <https://docs.circuitpython.org/projects/framebuf/en/latest/>`_.\n\nFor information on building library documentation, please check out `this guide <https://learn.adafruit.com/creating-and-sharing-a-circuitpython-library/sharing-our-docs-on-readthedocs#sphinx-5-1>`_.\n\nContributing\n============\n\nContributions are welcome! Please read our `Code of Conduct\n<https://github.com/adafruit/Adafruit_CircuitPython_framebuf/blob/main/CODE_OF_CONDUCT.md>`_\nbefore contributing to help this project stay welcoming.\n",
+        "description_content_type": "text/x-rst",
+        "keywords": [
+          "adafruit",
+          "display",
+          "framebuf",
+          "framebuffer",
+          "software",
+          "hardware",
+          "micropython",
+          "circuitpython"
+        ],
+        "author_email": "Adafruit Industries <circuitpython@adafruit.com>",
+        "license_expression": "MIT",
+        "license_file": [
+          "LICENSE"
+        ],
+        "classifier": [
+          "Intended Audience :: Developers",
+          "Topic :: Software Development :: Libraries",
+          "Topic :: Software Development :: Embedded Systems",
+          "Topic :: System :: Hardware",
+          "Programming Language :: Python :: 3"
+        ],
+        "requires_dist": [
+          "Adafruit-Blinka"
+        ],
+        "project_url": [
+          "Homepage, https://github.com/adafruit/Adafruit_CircuitPython_framebuf"
+        ],
+        "provides_extra": [
+          "optional"
+        ]
+      },
+      "metadata_location": "/home/pi/ambientsense-lilac15/.venv/lib/python3.13/site-packages/adafruit_circuitpython_framebuf-1.6.12.dist-info",
+      "installer": "pip",
+      "requested": false
+    },
+    {
+      "metadata": {
+        "metadata_version": "2.4",
+        "name": "adafruit-circuitpython-typing",
+        "version": "1.13.0",
+        "dynamic": [
+          "license-file"
+        ],
+        "summary": "Types needed for type annotation that are not in `typing`",
+        "description": "Introduction\n============\n\n.. image:: https://readthedocs.org/projects/adafruit-circuitpython-typing/badge/?version=latest\n    :target: https://docs.circuitpython.org/projects/adafruit-circuitpython-typing/en/latest/\n    :alt: Documentation Status\n\n.. image:: https://github.com/adafruit/Adafruit_CircuitPython_Bundle/blob/main/badges/adafruit_discord.svg\n    :target: https://adafru.it/discord\n    :alt: Discord\n\n.. image:: https://github.com/adafruit/Adafruit_CircuitPython_Typing/workflows/Build%20CI/badge.svg\n    :target: https://github.com/adafruit/Adafruit_CircuitPython_Typing/actions\n    :alt: Build Status\n\n.. image:: https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json\n    :target: https://github.com/astral-sh/ruff\n    :alt: Code Style: Ruff\n\nDefinitions not in the standard `typing` module that are\nneeded for type annotation of CircuitPython code.\n\nThis library is not needed at runtime for CircuitPython code, and does not need to be in the bundle.\n\n\nDependencies\n=============\n\n\n\nInstalling from PyPI\n=====================\n\nOn supported GNU/Linux systems like the Raspberry Pi, you can install the driver locally `from\nPyPI <https://pypi.org/project/adafruit-circuitpython-typing/>`_.\nTo install for current user:\n\n.. code-block:: shell\n\n    pip3 install adafruit-circuitpython-typing\n\nTo install system-wide (this may be required in some cases):\n\n.. code-block:: shell\n\n    sudo pip3 install adafruit-circuitpython-typing\n\nTo install in a virtual environment in your current project:\n\n.. code-block:: shell\n\n    mkdir project-name && cd project-name\n    python3 -m venv .venv\n    source .venv/bin/activate\n    pip3 install adafruit-circuitpython-typing\n\n\nDocumentation\n=============\nAPI documentation for this library can be found on `Read the Docs <https://docs.circuitpython.org/projects/adafruit-circuitpython-typing/en/latest/>`_.\n\nFor information on building library documentation, please check out\n`this guide <https://learn.adafruit.com/creating-and-sharing-a-circuitpython-library/sharing-our-docs-on-readthedocs#sphinx-5-1>`_.\n\nContributing\n============\n\nContributions are welcome! Please read our `Code of Conduct\n<https://github.com/adafruit/Adafruit_CircuitPython_Typing/blob/HEAD/CODE_OF_CONDUCT.md>`_\nbefore contributing to help this project stay welcoming.\n",
+        "description_content_type": "text/x-rst",
+        "keywords": [
+          "adafruit",
+          "blinka",
+          "circuitpython",
+          "micropython",
+          "circuitpython_typing"
+        ],
+        "author_email": "Adafruit Industries <circuitpython@adafruit.com>",
+        "license_expression": "MIT",
+        "license_file": [
+          "LICENSE"
+        ],
+        "classifier": [
+          "Intended Audience :: Developers",
+          "Topic :: Software Development :: Libraries",
+          "Topic :: Software Development :: Embedded Systems",
+          "Topic :: System :: Hardware",
+          "Programming Language :: Python :: 3"
+        ],
+        "requires_dist": [
+          "Adafruit-Blinka",
+          "adafruit-circuitpython-busdevice",
+          "adafruit-circuitpython-requests",
+          "typing_extensions~=4.0"
+        ],
+        "requires_python": ">=3.8",
+        "project_url": [
+          "Homepage, https://github.com/adafruit/Adafruit_CircuitPython_Typing"
+        ],
+        "provides_extra": [
+          "optional"
+        ]
+      },
+      "metadata_location": "/home/pi/ambientsense-lilac15/.venv/lib/python3.13/site-packages/adafruit_circuitpython_typing-1.13.0.dist-info",
+      "installer": "pip",
+      "requested": false
+    },
+    {
+      "metadata": {
+        "metadata_version": "2.4",
+        "name": "gpiozero",
+        "version": "2.0.1.post3",
+        "dynamic": [
+          "license-file"
+        ],
+        "summary": "A simple interface to GPIO devices with Raspberry Pi",
+        "description": "========\ngpiozero\n========\n\nA simple interface to GPIO devices with `Raspberry Pi`_, developed and\nmaintained by `Ben Nuttall`_ and `Dave Jones`_.\n\n.. _Raspberry Pi: https://www.raspberrypi.com/\n.. _Ben Nuttall: https://github.com/bennuttall\n.. _Dave Jones: https://github.com/waveform80\n\nAbout\n=====\n\nComponent interfaces are provided to allow a frictionless way to get started\nwith physical computing:\n\n.. code:: python\n\n    from gpiozero import LED\n    from time import sleep\n\n    led = LED(17)\n\n    while True:\n        led.on()\n        sleep(1)\n        led.off()\n        sleep(1)\n\nWith very little code, you can quickly get going connecting your components\ntogether:\n\n.. code:: python\n\n    from gpiozero import LED, Button\n    from signal import pause\n\n    led = LED(17)\n    button = Button(3)\n\n    button.when_pressed = led.on\n    button.when_released = led.off\n\n    pause()\n\nYou can advance to using the declarative paradigm along with provided\n`source tools`_ to describe the behaviour of devices and their\ninteractions:\n\n.. code:: python\n\n    from gpiozero import OutputDevice, MotionSensor, LightSensor\n    from gpiozero.tools import booleanized, all_values\n    from signal import pause\n\n    garden = OutputDevice(17)\n    motion = MotionSensor(4)\n    light = LightSensor(5)\n\n    garden.source = all_values(booleanized(light, 0, 0.1), motion)\n\n    pause()\n\nSee the chapter on `Source/Values`_ for more information.\n\n.. _Source/Values: https://gpiozero.readthedocs.io/en/stable/source_values.html\n.. _source tools: https://gpiozero.readthedocs.io/en/stable/api_tools.html\n\nThe library includes interfaces to many simple everyday components, as well as\nsome more complex things like sensors, analogue-to-digital converters, full\ncolour LEDs, robotics kits and more. See the `Recipes`_ chapter of the\ndocumentation for ideas on how to get started.\n\n.. _Recipes: https://gpiozero.readthedocs.io/en/stable/recipes.html\n\nPin factories\n=============\n\nGPIO Zero builds on a number of underlying pin libraries. You can select a\nparticular pin library to be used, either for the whole script or per-device,\naccording to your needs. See the section on `changing the pin factory`_.\n\n.. _changing the pin factory: https://gpiozero.readthedocs.io/en/stable/api_pins.html#changing-the-pin-factory\n\nA \"mock pin\" interface is also provided for testing purposes. Read more about\nthis in the section on `mock pins`_.\n\n.. _mock pins: https://gpiozero.readthedocs.io/en/stable/api_pins.html#mock-pins\n\nInstallation\n============\n\nGPIO Zero is installed by default in the Raspberry Pi OS desktop images,\navailable from `raspberrypi.com`_. To install on Raspberry Pi OS Lite or other\noperating systems, including for PCs using remote GPIO or mock pins, see the\n`Installing`_ chapter.\n\n.. _raspberrypi.com: https://www.raspberrypi.com/software/\n.. _Installing: https://gpiozero.readthedocs.io/en/stable/installing.html\n\nDocumentation\n=============\n\nComprehensive documentation is available at https://gpiozero.readthedocs.io/.\nPlease refer to the `Contributing`_ and `Development`_ chapters in the\ndocumentation for information on contributing to the project.\n\n.. _Contributing: https://gpiozero.readthedocs.io/en/stable/contributing.html\n.. _Development: https://gpiozero.readthedocs.io/en/stable/development.html\n\nIssues and questions\n====================\n\nIf you have a feature request or bug report, please open an `issue on GitHub`_.\nIf you have a question or need help, this may be better suited to our `GitHub\ndiscussion board`_, the `Raspberry Pi Stack Exchange`_ or the `Raspberry Pi\nForums`_.\n\n.. _issue on GitHub: https://github.com/gpiozero/gpiozero/issues/new\n.. _GitHub discussion board: https://github.com/gpiozero/gpiozero/discussions\n.. _Raspberry Pi Stack Exchange: https://raspberrypi.stackexchange.com/\n.. _Raspberry Pi Forums: https://forums.raspberrypi.com/\n\nContributors\n============\n\n- `Alex Chan`_\n- `Alex Eames`_\n- `Andrew Scheller`_\n- `Barry Byford`_\n- `Cameron Davidson-Pilon`_\n- `Carl Monk`_\n- `Chris R`_\n- `Claire Pollard`_\n- `Clare Macrae`_\n- `Dan Jackson`_\n- `Daniele Procida`_\n- `damosurfer`_\n- `Dariusz Kowalczyk`_\n- `David Glaude`_\n- `Delcio Torres`_\n- `Edward Betts`_\n- `Fatih Sarhan`_\n- `Fangchen Li`_\n- `G.S.`_\n- `gnicki`_\n- `Ian Harcombe`_\n- `Jack Wearden`_\n- `Jeevan M R`_\n- `Josh Thorpe`_\n- `Kyle Morgan`_\n- `Linus Groh`_\n- `Mahallon`_\n- `Maksim Levental`_\n- `Martchus`_\n- `Martin O'Hanlon`_\n- `Mike Kazantsev`_\n- `Paulo Mateus`_\n- `Phil Howard`_\n- `Philippe Muller`_\n- `Rick Ansell`_\n- `Rimas Misevičius`_\n- `Robert Erdin`_\n- `Russel Winder`_\n- `Ryan Walmsley`_\n- `Schelto van Doorn`_\n- `Sofiia Kosovan`_\n- `Steve Amor`_\n- `Stewart Adcock`_\n- `Thijs Triemstra`_\n- `Tim Golden`_\n- `Yisrael Dov Lebow`_\n\nSee the `contributors page`_ on GitHub for more info.\n\n.. _Alex Chan: https://github.com/gpiozero/gpiozero/commits?author=alexwlchan\n.. _Alex Eames: https://github.com/gpiozero/gpiozero/commits?author=raspitv\n.. _Andrew Scheller: https://github.com/gpiozero/gpiozero/commits?author=lurch\n.. _Barry Byford: https://github.com/gpiozero/gpiozero/commits?author=ukBaz\n.. _Cameron Davidson-Pilon: https://github.com/gpiozero/gpiozero/commits?author=CamDavidsonPilon\n.. _Carl Monk: https://github.com/gpiozero/gpiozero/commits?author=ForToffee\n.. _Chris R: https://github.com/gpiozero/gpiozero/commits?author=chrisruk\n.. _Claire Pollard: https://github.com/gpiozero/gpiozero/commits?author=tuftii\n.. _Clare Macrae: https://github.com/gpiozero/gpiozero/commits?author=claremacrae\n.. _Dan Jackson: https://github.com/gpiozero/gpiozero/commits?author=e28eta\n.. _Daniele Procida: https://github.com/evildmp\n.. _Dariusz Kowalczyk: https://github.com/gpiozero/gpiozero/commits?author=darton\n.. _damosurfer: https://github.com/gpiozero/gpiozero/commits?author=damosurfer\n.. _David Glaude: https://github.com/gpiozero/gpiozero/commits?author=dglaude\n.. _Delcio Torres: https://github.com/gpiozero/gpiozero/commits?author=delciotorres\n.. _Edward Betts: https://github.com/gpiozero/gpiozero/commits?author=edwardbetts\n.. _Fatih Sarhan: https://github.com/gpiozero/gpiozero/commits?author=f9n\n.. _Fangchen Li: https://github.com/gpiozero/gpiozero/commits?author=fangchenli\n.. _G.S.: https://github.com/gpiozero/gpiozero/commits?author=gszy\n.. _gnicki: https://github.com/gpiozero/gpiozero/commits?author=gnicki2000\n.. _Ian Harcombe: https://github.com/gpiozero/gpiozero/commits?author=MrHarcombe\n.. _Jack Wearden: https://github.com/gpiozero/gpiozero/commits?author=NotBobTheBuilder\n.. _Jeevan M R: https://github.com/gpiozero/gpiozero/commits?author=jee1mr\n.. _Josh Thorpe: https://github.com/gpiozero/gpiozero/commits?author=ThorpeJosh\n.. _Kyle Morgan: https://github.com/gpiozero/gpiozero/commits?author=knmorgan\n.. _Linus Groh: https://github.com/gpiozero/gpiozero/commits?author=linusg\n.. _Mahallon: https://github.com/gpiozero/gpiozero/commits?author=Mahallon\n.. _Maksim Levental: https://github.com/gpiozero/gpiozero/commits?author=makslevental\n.. _Martchus: https://github.com/gpiozero/gpiozero/commits?author=Martchus\n.. _Martin O'Hanlon: https://github.com/martinohanlon/commits?author=martinohanlon\n.. _Mike Kazantsev: https://github.com/gpiozero/gpiozero/commits?author=mk-fg\n.. _Paulo Mateus: https://github.com/gpiozero/gpiozero/commits?author=SrMouraSilva\n.. _Phil Howard: https://github.com/gpiozero/gpiozero/commits?author=Gadgetoid\n.. _Philippe Muller: https://github.com/gpiozero/gpiozero/commits?author=pmuller\n.. _Rick Ansell: https://github.com/gpiozero/gpiozero/commits?author=ricksbt\n.. _Rimas Misevičius: https://github.com/gpiozero/gpiozero/commits?author=rmisev\n.. _Robert Erdin: https://github.com/gpiozero/gpiozero/commits?author=roberterdin\n.. _Russel Winder: https://github.com/russel\n.. _Ryan Walmsley: https://github.com/gpiozero/gpiozero/commits?author=ryanteck\n.. _Schelto van Doorn: https://github.com/gpiozero/gpiozero/commits?author=goloplo\n.. _Sofiia Kosovan: https://github.com/gpiozero/gpiozero/commits?author=SofiiaKosovan\n.. _Steve Amor: https://github.com/gpiozero/gpiozero/commits?author=SteveAmor\n.. _Stewart Adcock: https://github.com/gpiozero/gpiozero/commits?author=stewartadcock\n.. _Thijs Triemstra: https://github.com/gpiozero/gpiozero/commits?author=thijstriemstra\n.. _Tim Golden: https://github.com/gpiozero/gpiozero/commits?author=tjguk\n.. _Yisrael Dov Lebow: https://github.com/gpiozero/gpiozero/commits?author=yisraeldov\n\n.. _contributors page: https://github.com/gpiozero/gpiozero/graphs/contributors\n",
+        "description_content_type": "text/x-rst",
+        "keywords": [
+          "raspberrypi",
+          "gpio"
+        ],
+        "home_page": "https://gpiozero.readthedocs.io/",
+        "author": "Ben Nuttall",
+        "author_email": "ben@bennuttall.com",
+        "license": "BSD-3-Clause",
+        "license_file": [
+          "LICENSE.rst"
+        ],
+        "classifier": [
+          "Development Status :: 5 - Production/Stable",
+          "Intended Audience :: Education",
+          "Intended Audience :: Developers",
+          "Topic :: Education",
+          "Topic :: System :: Hardware",
+          "Programming Language :: Python :: 3.9",
+          "Programming Language :: Python :: 3.10",
+          "Programming Language :: Python :: 3.11",
+          "Programming Language :: Python :: 3.12",
+          "Programming Language :: Python :: Implementation :: PyPy"
+        ],
+        "requires_dist": [
+          "colorzero",
+          "importlib_resources~=5.0; python_version < \"3.10\"",
+          "importlib_metadata~=4.6; python_version < \"3.10\"",
+          "pytest; extra == \"test\"",
+          "pytest-cov; extra == \"test\"",
+          "sphinx>=4.0; extra == \"doc\"",
+          "sphinx-rtd-theme>=1.0; extra == \"doc\""
+        ],
+        "requires_python": ">=3.9",
+        "project_url": [
+          "Documentation, https://gpiozero.readthedocs.io/",
+          "Source Code, https://github.com/gpiozero/gpiozero",
+          "Issue Tracker, https://github.com/gpiozero/gpiozero/issues"
+        ],
+        "provides_extra": [
+          "test",
+          "doc"
+        ]
+      },
+      "metadata_location": "/home/pi/ambientsense-lilac15/.venv/lib/python3.13/site-packages/gpiozero-2.0.1.post3.dist-info",
+      "installer": "pip",
+      "requested": true
+    },
+    {
+      "metadata": {
+        "metadata_version": "2.1",
+        "name": "colorzero",
+        "version": "2.0",
+        "platform": [
+          "UNKNOWN"
+        ],
+        "summary": "Yet another Python color library",
+        "description": ".. -*- rst -*-\n\n=========\ncolorzero\n=========\n\ncolorzero is a color manipulation library for Python (yes, *another* one) which\naims to be reasonably simple to use and \"pythonic\" in nature.\n\nIt does *not* aim to be as comprehensive, powerful, or that matter as *correct*\nas, say, `colormath`_.  colorzero originally grew out of work on my `picamera`_\nproject, hence it's intended to be sufficiently simple that school children can\nuse it without having to explain color spaces and illuminants. However, it does\naim to be useful to a wide range of skills, hence it does include basic\nfacilities for `CIE Lab`_ representations, and `Delta-E`_ calculations should\nyou need them.\n\nThe major difference between colorzero and other libraries (`grapefruit`_,\n`colormath`_, etc.) is that its ``Color`` class is a ``namedtuple`` descendent.\nThis means it is immutable; you cannot *directly* change the attributes of a\n``Color`` instance. The major advantage of this is that instances can be used\nas keys in dictionaries (for simple `LUTs`_), or placed in sets.\n\nManipulation of ``Color`` instances is done by typical operations with other\nclasses the result of which is a new ``Color`` instance. For example::\n\n    >>> Color('red') + Color('blue')\n    <Color html='#ff00ff' rgb=(1, 0, 1)>\n    >>> Color('magenta') - Color('red')\n    <Color html='#0000ff' rgb=(0, 0, 1)>\n    >>> Color('red') - Red(0.5)\n    <Color html='#800000' rgb=(0.5, 0, 0)>\n    >>> Color('green') + Color('grey').red\n    <Color html='#808000' rgb=(0.501961, 0.501961, 0)>\n    >>> Color.from_hls(0.5, 0.5, 1.0)\n    <Color html='#00ffff' rgb=(0, 1, 1)>\n    >>> Color.from_hls(0.5, 0.5, 1.0) * Lightness(0.8)\n    <Color html='#00cccc' rgb=(0, 0.8, 0.8)>\n    >>> (Color.from_hls(0.5, 0.5, 1.0) * Lightness(0.8)).hls\n    HLS(h=0.5, l=0.4, s=1.0)\n\nLinks\n=====\n\n* The code is licensed under the `BSD license`_\n* The `source code`_ can be obtained from GitHub, which also hosts the `bug\n  tracker`_\n* The `documentation`_ (which includes installation, quick-start examples, and\n  lots of code recipes) can be read on ReadTheDocs\n* Packages can be downloaded from `PyPI`_, but reading the installation\n  instructions is more likely to be useful\n\n\n.. _picamera: https://picamera.readthedocs.io/\n.. _colormath: https://python-colormath.readthedocs.io/\n.. _grapefruit: https://grapefruit.readthedocs.io/\n.. _CIE Lab: https://en.wikipedia.org/wiki/Lab_color_space\n.. _Delta-E: https://en.wikipedia.org/wiki/Color_difference\n.. _PyPI: http://pypi.python.org/pypi/colorzero/\n.. _documentation: http://colorzero.readthedocs.io/\n.. _source code: https://github.com/waveform80/colorzero\n.. _bug tracker: https://github.com/waveform80/colorzero/issues\n.. _BSD license: http://opensource.org/licenses/BSD-3-Clause\n.. _LUTs: https://en.wikipedia.org/wiki/Lookup_table#Lookup_tables_in_image_processing\n\n\n",
+        "keywords": [
+          "color"
+        ],
+        "home_page": "UNKNOWN",
+        "author": "Dave Jones",
+        "author_email": "dave@waveform.org.uk",
+        "license": "BSD-3-Clause",
+        "classifier": [
+          "Development Status :: 5 - Production/Stable",
+          "Intended Audience :: Education",
+          "Intended Audience :: Developers",
+          "Topic :: Education",
+          "License :: OSI Approved :: BSD License",
+          "Programming Language :: Python :: 3",
+          "Programming Language :: Python :: 3.5",
+          "Programming Language :: Python :: 3.6",
+          "Programming Language :: Python :: 3.7",
+          "Programming Language :: Python :: 3.8",
+          "Programming Language :: Python :: 3.9",
+          "Programming Language :: Python :: Implementation :: PyPy"
+        ],
+        "requires_dist": [
+          "setuptools",
+          "pkginfo ; extra == 'doc'",
+          "sphinx ; extra == 'doc'",
+          "sphinx-rtd-theme ; extra == 'doc'",
+          "pytest ; extra == 'test'",
+          "pytest-cov ; extra == 'test'"
+        ],
+        "project_url": [
+          "Documentation, https://colorzero.readthedocs.io/",
+          "Source Code, https://github.com/waveform80/colorzero/",
+          "Issue Tracker, https://github.com/waveform80/colorzero/issues"
+        ],
+        "provides_extra": [
+          "doc",
+          "test"
+        ]
+      },
+      "metadata_location": "/home/pi/ambientsense-lilac15/.venv/lib/python3.13/site-packages/colorzero-2.0.dist-info",
+      "installer": "pip",
+      "requested": false
+    },
+    {
+      "metadata": {
+        "metadata_version": "2.4",
+        "name": "setuptools",
+        "version": "84.2.1",
+        "dynamic": [
+          "license-file"
+        ],
+        "summary": "Most extensible Python build backend with support for C/C++ extension modules",
+        "description": ".. |pypi-version| image:: https://img.shields.io/pypi/v/setuptools.svg\n   :target: https://pypi.org/project/setuptools\n\n.. |py-version| image:: https://img.shields.io/pypi/pyversions/setuptools.svg\n\n.. |test-badge| image:: https://github.com/pypa/setuptools/actions/workflows/main.yml/badge.svg\n   :target: https://github.com/pypa/setuptools/actions?query=workflow%3A%22tests%22\n   :alt: tests\n\n.. |ruff-badge| image:: https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/charliermarsh/ruff/main/assets/badge/v2.json\n   :target: https://github.com/astral-sh/ruff\n   :alt: Ruff\n\n.. |docs-badge| image:: https://img.shields.io/readthedocs/setuptools/latest.svg\n   :target: https://setuptools.pypa.io\n\n.. |skeleton-badge| image:: https://img.shields.io/badge/skeleton-2026-informational\n   :target: https://blog.jaraco.com/skeleton\n\n.. |codecov-badge| image:: https://img.shields.io/codecov/c/github/pypa/setuptools/master.svg?logo=codecov&logoColor=white\n   :target: https://codecov.io/gh/pypa/setuptools\n\n.. |tidelift-badge| image:: https://tidelift.com/badges/github/pypa/setuptools?style=flat\n   :target: https://tidelift.com/subscription/pkg/pypi-setuptools?utm_source=pypi-setuptools&utm_medium=readme\n\n.. |discord-badge| image:: https://img.shields.io/discord/803025117553754132\n   :target: https://discord.com/channels/803025117553754132/815945031150993468\n   :alt: Discord\n\n|pypi-version| |py-version| |test-badge| |ruff-badge| |docs-badge| |skeleton-badge| |codecov-badge| |discord-badge|\n\nSee the `Quickstart <https://setuptools.pypa.io/en/latest/userguide/quickstart.html>`_\nand the `User's Guide <https://setuptools.pypa.io/en/latest/userguide/>`_ for\ninstructions on how to use Setuptools.\n\nQuestions and comments should be directed to `GitHub Discussions\n<https://github.com/pypa/setuptools/discussions>`_.\nBug reports and especially tested patches may be\nsubmitted directly to the `bug tracker\n<https://github.com/pypa/setuptools/issues>`_.\n\n\nCode of Conduct\n===============\n\nEveryone interacting in the setuptools project's codebases, issue trackers,\nchat rooms, and fora is expected to follow the\n`PSF Code of Conduct <https://github.com/pypa/.github/blob/main/CODE_OF_CONDUCT.md>`_.\n\n\nFor Enterprise\n==============\n\nAvailable as part of the Tidelift Subscription.\n\nSetuptools and the maintainers of thousands of other packages are working with Tidelift to deliver one enterprise subscription that covers all of the open source you use.\n\n`Learn more <https://tidelift.com/subscription/pkg/pypi-setuptools?utm_source=pypi-setuptools&utm_medium=referral&utm_campaign=github>`_.\n",
+        "description_content_type": "text/x-rst",
+        "keywords": [
+          "CPAN",
+          "PyPI",
+          "distutils",
+          "eggs",
+          "package",
+          "management"
+        ],
+        "author_email": "Python Packaging Authority <distutils-sig@python.org>",
+        "license_expression": "MIT",
+        "license_file": [
+          "LICENSE"
+        ],
+        "classifier": [
+          "Development Status :: 5 - Production/Stable",
+          "Intended Audience :: Developers",
+          "Programming Language :: Python :: 3",
+          "Programming Language :: Python :: 3 :: Only",
+          "Topic :: Software Development :: Libraries :: Python Modules",
+          "Topic :: System :: Archiving :: Packaging",
+          "Topic :: System :: Systems Administration",
+          "Topic :: Utilities"
+        ],
+        "requires_dist": [
+          "pytest!=8.1.*,>=6; extra == \"test\"",
+          "virtualenv>=13.0.0; extra == \"test\"",
+          "wheel>=0.44.0; extra == \"test\"",
+          "pip>=19.1; extra == \"test\"",
+          "packaging>=26.3; extra == \"test\"",
+          "jaraco.envs>=2.2; extra == \"test\"",
+          "pytest-xdist>=3; extra == \"test\"",
+          "jaraco.path>=3.7.2; extra == \"test\"",
+          "build[virtualenv]>=1.0.3; extra == \"test\"",
+          "filelock>=3.4.0; extra == \"test\"",
+          "ini2toml[lite]>=0.14; extra == \"test\"",
+          "tomli-w>=1.0.0; extra == \"test\"",
+          "pytest-timeout; extra == \"test\"",
+          "pytest-perf; sys_platform != \"cygwin\" and extra == \"test\"",
+          "jaraco.develop>=7.21; (python_version >= \"3.9\" and sys_platform != \"cygwin\") and extra == \"test\"",
+          "pytest-home>=0.5; extra == \"test\"",
+          "pytest-subprocess; extra == \"test\"",
+          "pyproject-hooks!=1.1; extra == \"test\"",
+          "jaraco.test>=5.5; extra == \"test\"",
+          "sphinx>=3.5; extra == \"doc\"",
+          "jaraco.packaging>=9.3; extra == \"doc\"",
+          "rst.linker>=1.9; extra == \"doc\"",
+          "furo; extra == \"doc\"",
+          "sphinx-lint; extra == \"doc\"",
+          "jaraco.tidelift>=1.4; extra == \"doc\"",
+          "pygments-github-lexers==0.0.5; extra == \"doc\"",
+          "sphinx-favicon; extra == \"doc\"",
+          "sphinx-inline-tabs; extra == \"doc\"",
+          "sphinx-reredirects; extra == \"doc\"",
+          "sphinxcontrib-towncrier; extra == \"doc\"",
+          "sphinx-notfound-page<2,>=1; extra == \"doc\"",
+          "pyproject-hooks!=1.1; extra == \"doc\"",
+          "towncrier<24.7; extra == \"doc\"",
+          "packaging>=26.3; extra == \"core\"",
+          "more_itertools>=8.8; extra == \"core\"",
+          "jaraco.text>=3.7; extra == \"core\"",
+          "importlib_metadata>=6; python_version < \"3.10\" and extra == \"core\"",
+          "tomli>=2.0.1; python_version < \"3.11\" and extra == \"core\"",
+          "wheel>=0.43.0; extra == \"core\"",
+          "jaraco.functools>=4; extra == \"core\"",
+          "more_itertools; extra == \"core\"",
+          "pytest-checkdocs>=2.14; extra == \"check\"",
+          "pytest-ruff>=0.2.1; sys_platform != \"cygwin\" and extra == \"check\"",
+          "ruff>=0.13.0; sys_platform != \"cygwin\" and extra == \"check\"",
+          "pytest-cov; extra == \"cover\"",
+          "pytest-enabler>=3.4; extra == \"enabler\"",
+          "pytest-mypy>=1.0.1; platform_python_implementation != \"PyPy\" and extra == \"type\"",
+          "mypy==1.18.*; extra == \"type\"",
+          "importlib_metadata>=7.0.2; python_version < \"3.10\" and extra == \"type\"",
+          "jaraco.develop>=7.21; sys_platform != \"cygwin\" and extra == \"type\""
+        ],
+        "requires_python": ">=3.10",
+        "project_url": [
+          "Source, https://github.com/pypa/setuptools",
+          "Documentation, https://setuptools.pypa.io/",
+          "Changelog, https://setuptools.pypa.io/en/stable/history.html"
+        ],
+        "provides_extra": [
+          "test",
+          "doc",
+          "ssl",
+          "certs",
+          "core",
+          "check",
+          "cover",
+          "enabler",
+          "type"
+        ]
+      },
+      "metadata_location": "/home/pi/ambientsense-lilac15/.venv/lib/python3.13/site-packages/setuptools-84.2.1.dist-info",
+      "installer": "pip",
+      "requested": false
+    },
+    {
+      "metadata": {
+        "metadata_version": "2.1",
+        "name": "binho-host-adapter",
+        "version": "0.1.6",
+        "platform": [
+          "UNKNOWN"
+        ],
+        "summary": "Python Libraries for Binho Multi-Protocol USB Host Adapters",
+        "description": "# Binho Host Adapter Python Libraries\n\n### Introduction\n\nCross-platform Python 3.x library for automated control of Binho Multi-Protocol USB Host Adapters. More information about the device can be found at https://www.binho.io\n\n### Dependencies\n\nThis library requires [pySerial](https://github.com/pyserial/pyserial) for cross-platform access of the serial port. This library will be installed automatically by pip, however for easy reference, this can be manually installed simply by running the following command:\n```\npip install pyserial\n```\n\n### Installation\n\nThis library can be installed easily with the following command:\n```\npip install binho-host-adapter\n```\n\n### Example Usage\n\n```python\nfrom binhoHostAdapter import binhoHostAdapter\nfrom binhoHostAdapter import binhoUtilities\n\nprint(\"Demo Script with Binho Host Adapter Python Libraries\")\nprint\n\ndevices = binhoUtilities.listAvailableDevices()\n\nif len(devices) == 0:\n\tprint(\"No Devices Found!\")\n\texit()\n\nelif len(devices) == 1:\n\tCOMPORT = devices[0]\n\tprint(\"Found 1 attached adapter @ \" + devices[0])\n\tprint\nelse:\n\tCOMPORT = devices[0]\n\tprint(\"Found more than 1 attached adapter, using first device found on \" + COMPORT)\n\tprint\n\nprint(\"Opening \" + COMPORT + \"...\")\nprint\n\n# create the binhoHostAdapter object\nbinho = binhoHostAdapter.binhoHostAdapter(COMPORT)\n\nprint(\"Connecting to host adapter...\")\nprint(binho.getDeviceID())\nprint\n```\n### Documentation\n\nThe full set of documentation for this python library can be found at https://support.binho.io/python-libraries\n\n\n",
+        "description_content_type": "text/markdown",
+        "home_page": "https://binho.io",
+        "author": "Binho LLC",
+        "author_email": "support@binho.io",
+        "license": "UNKNOWN",
+        "classifier": [
+          "Programming Language :: Python :: 3",
+          "License :: OSI Approved :: MIT License",
+          "Operating System :: OS Independent"
+        ],
+        "requires_dist": [
+          "pyserial"
+        ]
+      },
+      "metadata_location": "/home/pi/ambientsense-lilac15/.venv/lib/python3.13/site-packages/binho_host_adapter-0.1.6.dist-info",
+      "installer": "pip",
+      "requested": false
+    },
+    {
+      "metadata": {
+        "metadata_version": "2.2",
+        "name": "pyusb",
+        "version": "1.3.1",
+        "dynamic": [
+          "author",
+          "author-email",
+          "classifier",
+          "description",
+          "home-page",
+          "project-url",
+          "requires-python",
+          "summary"
+        ],
+        "summary": "Easy USB access for Python",
+        "description": "\nPyUSB offers easy USB devices communication in Python.\nIt should work without additional code in any environment with\nPython >= 3.9, ctypes and a pre-built USB backend library\n(currently: libusb 1.x, libusb 0.1.x or OpenUSB).\n",
+        "home_page": "https://pyusb.github.io/pyusb",
+        "author": "Jonas Malaco",
+        "author_email": "me@jonasmalaco.com",
+        "license_file": [
+          "LICENSE"
+        ],
+        "classifier": [
+          "Development Status :: 5 - Production/Stable",
+          "Intended Audience :: Developers",
+          "Intended Audience :: Information Technology",
+          "Intended Audience :: Manufacturing",
+          "Intended Audience :: Science/Research",
+          "Intended Audience :: System Administrators",
+          "Intended Audience :: Telecommunications Industry",
+          "License :: OSI Approved :: BSD License",
+          "Natural Language :: English",
+          "Operating System :: MacOS :: MacOS X",
+          "Operating System :: Microsoft :: Windows :: Windows Vista",
+          "Operating System :: Microsoft :: Windows :: Windows 7",
+          "Operating System :: Microsoft :: Windows :: Windows 10",
+          "Operating System :: POSIX :: BSD :: FreeBSD",
+          "Operating System :: POSIX :: BSD :: NetBSD",
+          "Operating System :: POSIX :: BSD :: OpenBSD",
+          "Operating System :: POSIX :: Linux",
+          "Operating System :: POSIX :: SunOS/Solaris",
+          "Programming Language :: Python :: 3.9",
+          "Programming Language :: Python :: 3.10",
+          "Programming Language :: Python :: 3.11",
+          "Programming Language :: Python :: 3.12",
+          "Programming Language :: Python :: 3.13",
+          "Programming Language :: Python :: Implementation :: CPython",
+          "Programming Language :: Python :: Implementation :: IronPython",
+          "Programming Language :: Python :: Implementation :: Jython",
+          "Programming Language :: Python :: Implementation :: PyPy",
+          "Topic :: Scientific/Engineering :: Interface Engine/Protocol Translator",
+          "Topic :: Software Development :: Libraries",
+          "Topic :: Software Development :: Libraries :: Python Modules",
+          "Topic :: System :: Hardware :: Hardware Drivers"
+        ],
+        "requires_python": ">=3.9.0",
+        "project_url": [
+          "docs/Tutorial, https://github.com/pyusb/pyusb/blob/master/docs/tutorial.rst",
+          "docs/FAQ, https://github.com/pyusb/pyusb/blob/master/docs/faq.rst",
+          "Source, https://github.com/pyusb/pyusb"
+        ]
+      },
+      "metadata_location": "/home/pi/ambientsense-lilac15/.venv/lib/python3.13/site-packages/pyusb-1.3.1.dist-info",
+      "installer": "pip",
+      "requested": false
+    }
+  ],
+  "environment": {
+    "implementation_name": "cpython",
+    "implementation_version": "3.13.5",
+    "os_name": "posix",
+    "platform_machine": "aarch64",
+    "platform_release": "6.18.65+rpt-rpi-v8",
+    "platform_system": "Linux",
+    "platform_version": "#1 SMP PREEMPT Debian 1:6.18.65-1+rpt1 (2026-11-27)",
+    "python_full_version": "3.13.5",
+    "platform_python_implementation": "CPython",
+    "python_version": "3.13",
+    "sys_platform": "linux"
+  }
+}
